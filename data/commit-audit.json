@@ -1,11 +1,80 @@
 {
-  "updatedAt": "2026. 11. 28. 22:53",
+  "updatedAt": "2026. 11. 29. 06:32",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "727535cd7dd2d4431563446df58cdb5f93fc964c",
+      "message": "[Fix] 버그들 수정",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/727535cd7dd2d4431563446df58cdb5f93fc964c",
+      "date": "2026-11-28T17:47:55Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "shingumingi",
+      "gitAuthorName": "shingumingi",
+      "gitAuthorEmail": "pettid0314@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 41,
+        "additions": 1652711,
+        "deletions": 4587,
+        "meaningful_change": 1657296,
+        "meaningful_file_count": 40,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "4ce01f8ecfec3af5730eb4d31cdcf6dea00c6f4d",
+      "message": "[Feat] 기믹 수행 후 NPC 반응 변화 세분화",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/4ce01f8ecfec3af5730eb4d31cdcf6dea00c6f4d",
+      "date": "2026-11-28T15:10:30Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 633,
+        "deletions": 56,
+        "meaningful_change": 689,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "bc382cbfef466bd2cb380834f8257da89804d8c3",
+      "message": "[Feat] 무기들이 아이템 밀 수 있도록 수정",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/bc382cbfef466bd2cb380834f8257da89804d8c3",
+      "date": "2026-11-28T14:27:05Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 18,
+        "additions": 692,
+        "deletions": 163,
+        "meaningful_change": 853,
+        "meaningful_file_count": 17,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
     {
       "projectName": "1학년 B반 6팀",
       "repo": "tjd6356-afk/2-_-",
