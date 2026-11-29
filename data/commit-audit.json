@@ -1,11 +1,218 @@
 {
-  "updatedAt": "2026. 11. 29. 11:49",
+  "updatedAt": "2026. 11. 29. 20:30",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "2학년 1팀",
+      "repo": "suyan05/PharaohCube",
+      "branch": "main",
+      "sha": "588db5c73fb02ec1359ca3c66e88c65fc4511296",
+      "message": "[Feat] 소베크 서브 섬이 앞 퍼즐 클리어 후 물속에서 떠오르게 변경 & 불씨 E 오작동, 소베크의 이빨 효과 수정",
+      "url": "https://github.com/suyan05/PharaohCube/commit/588db5c73fb02ec1359ca3c66e88c65fc4511296",
+      "date": "2026-11-29T10:10:32Z",
+      "expectedGithub": "suyan05",
+      "actualGithub": "kangxogh1013",
+      "gitAuthorName": "kangxogh1013",
+      "gitAuthorEmail": "ho1013sl@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 9,
+        "additions": 1093,
+        "deletions": 20,
+        "meaningful_change": 1109,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "d82d1f9a08ae24eea95caae8b80fe6facbf1780f",
+      "message": "[Feat] 순찰하는 적 및 플레이어 추적, 적들 별 성격",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/d82d1f9a08ae24eea95caae8b80fe6facbf1780f",
+      "date": "2026-11-29T09:30:46Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 2,
+        "additions": 19,
+        "deletions": 11,
+        "meaningful_change": 30,
+        "meaningful_file_count": 2,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "cf46ba8e8a1673425ff073e335ba840767fc27cd",
+      "message": "적에게 문제 하나 있음",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/cf46ba8e8a1673425ff073e335ba840767fc27cd",
+      "date": "2026-11-29T09:24:59Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 4,
+        "additions": 724,
+        "deletions": 5,
+        "meaningful_change": 721,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 2팀",
+      "repo": "esuvean/PRESS-START_",
+      "branch": "main",
+      "sha": "ad6af39ec3743d441eaa5aa2c490651efda36102",
+      "message": "[Feat] 챕터5 UI적용및 연출 넣기",
+      "url": "https://github.com/esuvean/PRESS-START_/commit/ad6af39ec3743d441eaa5aa2c490651efda36102",
+      "date": "2026-11-29T09:01:35Z",
+      "expectedGithub": "esuvean",
+      "actualGithub": "esuvean",
+      "gitAuthorName": "esuvean",
+      "gitAuthorEmail": "esuvean@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 35,
+        "additions": 641,
+        "deletions": 111,
+        "meaningful_change": 750,
+        "meaningful_file_count": 34,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "a105a363dc534c297ec419bf5bd2ea674a686754",
+      "message": "[Feat] 레벨 시스템 구현",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/a105a363dc534c297ec419bf5bd2ea674a686754",
+      "date": "2026-11-29T06:55:30Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": "fti11",
+      "gitAuthorName": "fti11",
+      "gitAuthorEmail": "mxonstruck@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 14,
+        "additions": 3608,
+        "deletions": 394,
+        "meaningful_change": 3986,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 6팀",
+      "repo": "jeolje934-dot/GPA_6A_TeamProject",
+      "branch": "main",
+      "sha": "105494d127e0770bf0f7e067ed09b62174c36045",
+      "message": "[Feat] 아이템 2종 능력 추가 및 오타 수정",
+      "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/105494d127e0770bf0f7e067ed09b62174c36045",
+      "date": "2026-11-29T06:18:32Z",
+      "expectedGithub": "jeolje934-dot",
+      "actualGithub": "mu0e07",
+      "gitAuthorName": "mu0e07",
+      "gitAuthorEmail": "mu0e07@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 11,
+        "additions": 2917,
+        "deletions": 99,
+        "meaningful_change": 3016,
+        "meaningful_file_count": 11,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "b470fad1efedbd8cb1e23ed3107bc3a732378411",
+      "message": "적 매커니즘 완성 된것 같긴한데 아직 확인 안해봄",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/b470fad1efedbd8cb1e23ed3107bc3a732378411",
+      "date": "2026-11-29T05:48:39Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 15,
+        "additions": 858,
+        "deletions": 12,
+        "meaningful_change": 840,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "c02689b20939e78e9d19bdad034485e8218ec1ef",
+      "message": "적 공격함",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/c02689b20939e78e9d19bdad034485e8218ec1ef",
+      "date": "2026-11-29T03:58:47Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 126,
+        "deletions": 54,
+        "meaningful_change": 180,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "7e81e3d41a3e0bff355e074d515e4b2a212f2efb",
+      "message": "적 코드 수정 아직 완성 아님",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/7e81e3d41a3e0bff355e074d515e4b2a212f2efb",
+      "date": "2026-11-29T03:21:26Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 14,
+        "additions": 758,
+        "deletions": 89,
+        "meaningful_change": 831,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
     {
       "projectName": "2학년 2팀",
       "repo": "esuvean/PRESS-START_",
@@ -464,6 +671,52 @@
         "meaningful_file_count": 1,
         "suspicious_score": 35,
         "judgment": "확인필요"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "8a206ee71d5749978db79e9ad7d401e152348a6a",
+      "message": "[Feat] 방 컨디션 시스템",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/8a206ee71d5749978db79e9ad7d401e152348a6a",
+      "date": "2026-11-28T08:36:04Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": "fti11",
+      "gitAuthorName": "fti11",
+      "gitAuthorEmail": "mxonstruck@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 1,
+        "additions": 8,
+        "deletions": 0,
+        "meaningful_change": 8,
+        "meaningful_file_count": 1,
+        "suspicious_score": 15,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "628a68dfa9d4d5bea3e997afe05b3a74249b4d2f",
+      "message": "Merge branch 'main' into DH",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/628a68dfa9d4d5bea3e997afe05b3a74249b4d2f",
+      "date": "2026-11-28T08:07:40Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": "fti11",
+      "gitAuthorName": "fti11",
+      "gitAuthorEmail": "mxonstruck@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 11,
+        "additions": 2516,
+        "deletions": 1138,
+        "meaningful_change": 3654,
+        "meaningful_file_count": 11,
+        "suspicious_score": 0,
+        "judgment": "정상"
       }
     },
     {
@@ -1359,6 +1612,29 @@
         "deletions": 0,
         "meaningful_change": 12514,
         "meaningful_file_count": 32,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "e7be51a047cb991a104cf4e861866cd323cb32f2",
+      "message": "[Feat] Lobby 씬 나가기 버튼",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/e7be51a047cb991a104cf4e861866cd323cb32f2",
+      "date": "2026-11-25T16:17:28Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": "fti11",
+      "gitAuthorName": "fti11",
+      "gitAuthorEmail": "mxonstruck@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 433,
+        "deletions": 37,
+        "meaningful_change": 470,
+        "meaningful_file_count": 3,
         "suspicious_score": 0,
         "judgment": "정상"
       }
