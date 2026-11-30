@@ -1,11 +1,172 @@
 {
-  "updatedAt": "2026. 11. 30. 04:56",
+  "updatedAt": "2026. 11. 30. 10:50",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "dba23bafca43c5278029d9b808e27aaadf6222fb",
+      "message": "[Chore] 캐릭터 리소스 추가, 변경",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/dba23bafca43c5278029d9b808e27aaadf6222fb",
+      "date": "2026-11-30T01:45:27Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 16,
+        "additions": 1141,
+        "deletions": 0,
+        "meaningful_change": 48,
+        "meaningful_file_count": 8,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "2728039b72c89265bae8638bbc5375aac3aa4fd0",
+      "message": "[Chore] 덱 좌우 위치, 플로팅 텍스트 위치 조정",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/2728039b72c89265bae8638bbc5375aac3aa4fd0",
+      "date": "2026-11-30T01:32:01Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 2,
+        "additions": 6,
+        "deletions": 4,
+        "meaningful_change": 10,
+        "meaningful_file_count": 2,
+        "suspicious_score": 15,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "a2a04deb853a82eeedda9dc9327ee63f32477943",
+      "message": "빌드파일 다시 올림",
+      "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943",
+      "date": "2026-11-29T23:00:14Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 28,
+        "deletions": 392,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "b11beac56ffa4be757f637ab6eda7ae43be76364",
+      "message": "빌드 파일 및 LFS 설정 추가",
+      "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364",
+      "date": "2026-11-29T22:34:20Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 6,
+        "deletions": 2493,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "fe71e0a7cd533d7009b808c5da9020dbaed0f86a",
+      "message": "[Fix]카드 데이터 수정",
+      "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a",
+      "date": "2026-11-29T22:24:18Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "23jihwan",
+      "gitAuthorName": "23jihwan",
+      "gitAuthorEmail": "dbwlghks7410@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 9,
+        "deletions": 3,
+        "meaningful_change": 12,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "3cf405bd0043beafafbe3ed5eb5422a5a82de3d9",
+      "message": "[Feat] 2층 구현 완료",
+      "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9",
+      "date": "2026-11-29T21:37:44Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "omh1228",
+      "gitAuthorName": "omh1228",
+      "gitAuthorEmail": "pigoh041228@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 81,
+        "additions": 3702,
+        "deletions": 10,
+        "meaningful_change": 634,
+        "meaningful_file_count": 44,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "7595271ea0bf9478222cd24d28194af61c5f1693",
+      "message": "[Feat] 맵 디자인 리뉴얼 밸런스 조절",
+      "url": "https://github.com/23jihwan/7_tim/commit/7595271ea0bf9478222cd24d28194af61c5f1693",
+      "date": "2026-11-29T20:23:29Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "omh1228",
+      "gitAuthorName": "omh1228",
+      "gitAuthorEmail": "pigoh041228@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 14,
+        "additions": 631,
+        "deletions": 79,
+        "meaningful_change": 281,
+        "meaningful_file_count": 11,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
     {
       "projectName": "3학년 1팀",
       "repo": "ahyun04/26TeamProject_2",

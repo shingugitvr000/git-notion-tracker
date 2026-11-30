@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 11. 30. 04:56",
+  "updatedAt": "2026. 11. 30. 10:50",
   "students": [
     {
       "name": "2학년 1팀",
@@ -16,8 +16,8 @@
       "status": "inactive",
       "weekly": [
         0,
-        0,
         3,
+        0,
         4,
         0,
         0,
@@ -50,7 +50,7 @@
         },
         {
           "message": "[Fix]맵 배치 수정",
-          "time": "34일 전",
+          "time": "35일 전",
           "sha": "8a6722c",
           "url": "https://github.com/suyan05/PharaohCube/commit/8a6722c485e74bffff25d3bc1eab00fc639458d3"
         }
@@ -69,11 +69,11 @@
       "status": "active",
       "weekly": [
         10,
-        10,
+        8,
         4,
         5,
-        17,
-        12,
+        22,
+        7,
         8
       ],
       "recent": [
@@ -281,8 +281,8 @@
       "status": "inactive",
       "weekly": [
         6,
-        11,
-        5,
+        12,
+        4,
         0,
         0,
         6,
@@ -439,7 +439,7 @@
       "lastCommit": "2일 전",
       "status": "active",
       "weekly": [
-        4,
+        1,
         5,
         2,
         3,
@@ -754,7 +754,7 @@
       "commits": 0,
       "semesterCommits": 58,
       "activeDays": 0,
-      "lastCommit": "85일 전",
+      "lastCommit": "86일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -768,13 +768,13 @@
       "recent": [
         {
           "message": "[Feat] 타이머 및 게임 종료 결과 UI 추가",
-          "time": "85일 전",
+          "time": "86일 전",
           "sha": "76b6ffc",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/76b6ffc6ae207ddeb3d48a586ee9ca4a598a1880"
         },
         {
           "message": "[Feat] 게임 종료 시스템 제작",
-          "time": "85일 전",
+          "time": "86일 전",
           "sha": "48bacc9",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/48bacc928caadc45515074a23ad65c3a07cce4eb"
         },
@@ -813,8 +813,8 @@
         6,
         13,
         2,
-        8,
-        7,
+        9,
+        6,
         6,
         0
       ],
@@ -863,12 +863,12 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        9,
+        8,
         2,
         3,
         8,
-        1,
-        4,
+        2,
+        3,
         2
       ],
       "recent": [
@@ -1016,11 +1016,11 @@
       "team": "23jihwan",
       "github": "23jihwan",
       "repo": "23jihwan/7_tim",
-      "commits": 0,
-      "semesterCommits": 44,
-      "activeDays": 0,
-      "lastCommit": "10일 전",
-      "status": "inactive",
+      "commits": 3,
+      "semesterCommits": 47,
+      "activeDays": 1,
+      "lastCommit": "오늘",
+      "status": "active",
       "weekly": [
         1,
         14,
@@ -1028,9 +1028,27 @@
         1,
         2,
         1,
-        0
+        3
       ],
       "recent": [
+        {
+          "message": "빌드파일 다시 올림",
+          "time": "오늘",
+          "sha": "a2a04de",
+          "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
+        },
+        {
+          "message": "빌드 파일 및 LFS 설정 추가",
+          "time": "오늘",
+          "sha": "b11beac",
+          "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
+        },
+        {
+          "message": "[Fix]카드 데이터 수정",
+          "time": "오늘",
+          "sha": "fe71e0a",
+          "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a"
+        },
         {
           "message": "[Fix]카드 데이터 수정",
           "time": "10일 전",
@@ -1042,24 +1060,59 @@
           "time": "14일 전",
           "sha": "673ec54",
           "url": "https://github.com/23jihwan/7_tim/commit/673ec54b7be99872e5e8b6b60fc6b9e53caf0fca"
+        }
+      ]
+    },
+    {
+      "name": "omh1228 (실제 커밋 작성자)",
+      "id": "omh1228",
+      "team": "2학년 7팀",
+      "github": "omh1228",
+      "repo": "23jihwan/7_tim",
+      "commits": 2,
+      "semesterCommits": 27,
+      "activeDays": 1,
+      "lastCommit": "오늘",
+      "status": "active",
+      "weekly": [
+        1,
+        7,
+        6,
+        0,
+        1,
+        3,
+        2
+      ],
+      "recent": [
+        {
+          "message": "[Feat] 2층 구현 완료",
+          "time": "오늘",
+          "sha": "3cf405b",
+          "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9"
         },
         {
-          "message": "[Feat] 카드 레시피 상점에 추가 및 카드 초반 조합 변경",
-          "time": "19일 전",
-          "sha": "34162aa",
-          "url": "https://github.com/23jihwan/7_tim/commit/34162aabf32ca5e2c110292617e78fbb8695e937"
+          "message": "[Feat] 맵 디자인 리뉴얼 밸런스 조절",
+          "time": "오늘",
+          "sha": "7595271",
+          "url": "https://github.com/23jihwan/7_tim/commit/7595271ea0bf9478222cd24d28194af61c5f1693"
         },
         {
-          "message": "[Fix]조합 오류 수정",
-          "time": "21일 전",
-          "sha": "e4dbac9",
-          "url": "https://github.com/23jihwan/7_tim/commit/e4dbac96be9f1c0c3f58e4a4f46d5f9741bb7194"
+          "message": "[Feat] 엘리트 보스 전투 보상 레시피 수정",
+          "time": "7일 전",
+          "sha": "a9c5847",
+          "url": "https://github.com/23jihwan/7_tim/commit/a9c584743c873c28d4c82480fa6b2eeec197d06c"
         },
         {
-          "message": "[Fix]보스 체력 수정 및 빌드파일",
-          "time": "32일 전",
-          "sha": "7d2745d",
-          "url": "https://github.com/23jihwan/7_tim/commit/7d2745d8e9ff75b33a30e8906084bd2eb0aaeacc"
+          "message": "[Feat] 엘리트몬스터 2단계 조합법 레시피 보스 3단계 조합법 레시피 보상 구현 및 이벤트에서 2,3단계 조합 레시피 뜨게 구현",
+          "time": "8일 전",
+          "sha": "b4868de",
+          "url": "https://github.com/23jihwan/7_tim/commit/b4868de24b2db3b6f784964c03b7aa8c4ca77c25"
+        },
+        {
+          "message": "[Feat] 휴식방에서 카드제거 최대 3장까지 추가",
+          "time": "13일 전",
+          "sha": "427c722",
+          "url": "https://github.com/23jihwan/7_tim/commit/427c722862433808aac65e4a7d41af7832506c6a"
         }
       ]
     },
@@ -1117,59 +1170,6 @@
       ]
     },
     {
-      "name": "omh1228 (실제 커밋 작성자)",
-      "id": "omh1228",
-      "team": "2학년 7팀",
-      "github": "omh1228",
-      "repo": "23jihwan/7_tim",
-      "commits": 0,
-      "semesterCommits": 25,
-      "activeDays": 0,
-      "lastCommit": "7일 전",
-      "status": "watch",
-      "weekly": [
-        1,
-        7,
-        6,
-        0,
-        1,
-        3,
-        0
-      ],
-      "recent": [
-        {
-          "message": "[Feat] 엘리트 보스 전투 보상 레시피 수정",
-          "time": "7일 전",
-          "sha": "a9c5847",
-          "url": "https://github.com/23jihwan/7_tim/commit/a9c584743c873c28d4c82480fa6b2eeec197d06c"
-        },
-        {
-          "message": "[Feat] 엘리트몬스터 2단계 조합법 레시피 보스 3단계 조합법 레시피 보상 구현 및 이벤트에서 2,3단계 조합 레시피 뜨게 구현",
-          "time": "7일 전",
-          "sha": "b4868de",
-          "url": "https://github.com/23jihwan/7_tim/commit/b4868de24b2db3b6f784964c03b7aa8c4ca77c25"
-        },
-        {
-          "message": "[Feat] 휴식방에서 카드제거 최대 3장까지 추가",
-          "time": "13일 전",
-          "sha": "427c722",
-          "url": "https://github.com/23jihwan/7_tim/commit/427c722862433808aac65e4a7d41af7832506c6a"
-        },
-        {
-          "message": "[Feat] 덱 추가 휴식방 강화 및 카드 지우기 추가",
-          "time": "17일 전",
-          "sha": "c56cc2b",
-          "url": "https://github.com/23jihwan/7_tim/commit/c56cc2b161a3d28d0c2c9c7ac3ac8f7edaa26b1f"
-        },
-        {
-          "message": "[Feat] 데모 버튼 누름",
-          "time": "32일 전",
-          "sha": "598f2c5",
-          "url": "https://github.com/23jihwan/7_tim/commit/598f2c51683512689e5aac68e79bc003d87773c7"
-        }
-      ]
-    },
-    {
       "name": "junhae0 (실제 커밋 작성자)",
       "id": "junhae0",
       "team": "2학년 7팀",
@@ -1210,8 +1210,8 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        4,
-        6,
+        5,
+        5,
         3,
         0,
         7,
@@ -1260,11 +1260,11 @@
       "commits": 12,
       "semesterCommits": 92,
       "activeDays": 5,
-      "lastCommit": "오늘",
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
-        9,
-        6,
+        10,
+        5,
         0,
         0,
         14,
@@ -1274,31 +1274,31 @@
       "recent": [
         {
           "message": "[FEAT] 게임(스크립트)최적화 1차",
-          "time": "오늘",
+          "time": "어제",
           "sha": "71a71a2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208"
         },
         {
           "message": "[FEAT] 팝업 데이터 초기화 2",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "539f31d",
           "url": "https://github.com/esuvean/PRESS-START_/commit/539f31db48f7f56829f484198c6cd980bac47e3d"
         },
         {
           "message": "[FEAT] 팝업 카테고리 배치",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "cd7d28a",
           "url": "https://github.com/esuvean/PRESS-START_/commit/cd7d28afb1a0d55b78f4af05d26d4723a12476c5"
         },
         {
           "message": "[FEAT] 팝업 배치 초기화 데이터 초기화",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "38c61fc",
           "url": "https://github.com/esuvean/PRESS-START_/commit/38c61fca4dffee8e6a438e8b520f7aae8a2dc78b"
         },
         {
           "message": "[FEAT] 배치 구현오류 수정",
-          "time": "어제",
+          "time": "2일 전",
           "sha": "c818642",
           "url": "https://github.com/esuvean/PRESS-START_/commit/c818642c37c1d5e8fa58817f4caee4de10e9202a"
         }
@@ -1636,8 +1636,8 @@
       "weekly": [
         0,
         21,
-        13,
-        4,
+        14,
+        3,
         17,
         41,
         0
@@ -1969,13 +1969,13 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         },
         {
           "message": "[Fix] 좌우 이동 속도 변경 , 메인 사운드 값 다운",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "f43691e",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/f43691e31a7dd5758ffe221f8762d79057131476"
         }
@@ -2043,7 +2043,7 @@
       "commits": 0,
       "semesterCommits": 9,
       "activeDays": 0,
-      "lastCommit": "9일 전",
+      "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -2057,31 +2057,31 @@
       "recent": [
         {
           "message": "[13]11.20일자 할당량 최종 수정",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "a346393",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/a3463932c522aa461e7b6d5a598a09ada1030b05"
         },
         {
           "message": "[12]나머지 ui",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "36ae10b",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/36ae10b93be1c302caa7b4fed03b3e983ad5d1f9"
         },
         {
           "message": "[11]빼먹은거",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "8e0ff6e",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/8e0ff6eb5e01f9f5556ce2575a9d965681fbc469"
         },
         {
           "message": "[10]상점까지",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "60d5111",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/60d5111179be86b9d99fbfd91f6d57481d6f7c6b"
         },
         {
           "message": "[9]업적패널",
-          "time": "9일 전",
+          "time": "10일 전",
           "sha": "bef6258",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/bef625883b7d0ffc0dc4b60615ee7019da68ee42"
         }
@@ -2175,7 +2175,7 @@
         },
         {
           "message": "[feat] 물타일 추가",
-          "time": "36일 전",
+          "time": "37일 전",
           "sha": "27d48fb",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/27d48fbfc37b8bc3440546d9031f8399f60b6fb0"
         },
@@ -2432,8 +2432,8 @@
         30,
         5,
         2,
-        9,
-        31,
+        10,
+        30,
         9
       ],
       "recent": [
@@ -2666,7 +2666,7 @@
       "commits": 0,
       "semesterCommits": 11,
       "activeDays": 0,
-      "lastCommit": "33일 전",
+      "lastCommit": "34일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -2680,31 +2680,31 @@
       "recent": [
         {
           "message": "Merge branch 'main' of https://github.com/qkrgml59/2026_2_TeamProject",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "6333835",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/63338356b00ee5260c0ff936fa116618be7a34b4"
         },
         {
           "message": "Merge team MapTest tilemap history into local prototype",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "a2e2900",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/a2e2900c53966ab4a272fe257c67b6cde7916c9f"
         },
         {
           "message": "[Fix] 새 게임 시작 씬을 MapTest로 변경",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "c5718a2",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c5718a2fbda53d59de9fa6a558aeb3eec3cbd31f"
         },
         {
           "message": "[Fix] MapTest에서 슬라이딩 비활성화",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "04e1673",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/04e1673226b1724253f244785b76f4896df905aa"
         },
         {
           "message": "[Feat] 지도 및 구역 이동, char2로 신규 캐릭터 전환 추가",
-          "time": "33일 전",
+          "time": "34일 전",
           "sha": "e0517d4",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e0517d4b41308bc74d5b2048ddbe8e7346f8797e"
         }
@@ -2945,13 +2945,13 @@
         },
         {
           "message": "[feat] 스탬프 데이터 생성",
-          "time": "43일 전",
+          "time": "44일 전",
           "sha": "fdfa5c6",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/fdfa5c6634ff90f1ef28bbba14b67b80c97f9047"
         },
         {
           "message": "[Refactor] 스탬프 데이터 처리 변경",
-          "time": "43일 전",
+          "time": "44일 전",
           "sha": "4dc3053",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4dc305309ed687f9966c7fc26f00e22e8e456dc1"
         },
@@ -3004,7 +3004,7 @@
         },
         {
           "message": "[feat] 티켓 이펙트 연출",
-          "time": "119일 전",
+          "time": "120일 전",
           "sha": "4c7c0ae",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4c7c0ae1fc7c873b5124572990746f97d0f2978d"
         },
@@ -3186,21 +3186,33 @@
       "team": "jinjooyoung",
       "github": "jinjooyoung",
       "repo": "jinjooyoung/DUAL-DUEL",
-      "commits": 4,
-      "semesterCommits": 218,
-      "activeDays": 4,
+      "commits": 6,
+      "semesterCommits": 220,
+      "activeDays": 5,
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        13,
-        19,
+        15,
+        16,
         12,
-        7,
-        18,
-        49,
-        4
+        11,
+        16,
+        47,
+        6
       ],
       "recent": [
+        {
+          "message": "[Chore] 캐릭터 리소스 추가, 변경",
+          "time": "오늘",
+          "sha": "dba23ba",
+          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/dba23bafca43c5278029d9b808e27aaadf6222fb"
+        },
+        {
+          "message": "[Chore] 덱 좌우 위치, 플로팅 텍스트 위치 조정",
+          "time": "오늘",
+          "sha": "2728039",
+          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/2728039b72c89265bae8638bbc5375aac3aa4fd0"
+        },
         {
           "message": "[Chore] 배틀씬 UI 재배치 완료",
           "time": "오늘",
@@ -3218,18 +3230,6 @@
           "time": "2일 전",
           "sha": "480f216",
           "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/480f2167d8f8339df516166c290f6f6ea104f029"
-        },
-        {
-          "message": "[Chore] 웹빌드 테스트",
-          "time": "6일 전",
-          "sha": "f3aa125",
-          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/f3aa1252aa12c607cd9656e59c3053c8ccaf6d62"
-        },
-        {
-          "message": "[Chore] 리소스 적용",
-          "time": "7일 전",
-          "sha": "89a4e5e",
-          "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/89a4e5e756cd669f0c3823f12685e96e378cf797"
         }
       ]
     },
@@ -3320,12 +3320,12 @@
       "lastCommit": "어제",
       "status": "active",
       "weekly": [
-        15,
+        11,
         23,
         20,
         25,
-        41,
-        37,
+        42,
+        36,
         31
       ],
       "recent": [
@@ -3370,7 +3370,7 @@
       "commits": 0,
       "semesterCommits": 10,
       "activeDays": 0,
-      "lastCommit": "11일 전",
+      "lastCommit": "12일 전",
       "status": "inactive",
       "weekly": [
         2,
@@ -3384,7 +3384,7 @@
       "recent": [
         {
           "message": "설정 패널 및 배경음 효과음 슬라이더 스크롤 버튼 추가",
-          "time": "11일 전",
+          "time": "12일 전",
           "sha": "1986ef1",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/1986ef11df456c11e0d99197f230201840c64dd6"
         },
@@ -3408,7 +3408,7 @@
         },
         {
           "message": "설정 패널 배경 추가",
-          "time": "36일 전",
+          "time": "37일 전",
           "sha": "37790a8",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/37790a8d882a3773697d27b9c210f9f2f7c33546"
         }
@@ -3427,7 +3427,7 @@
       "status": "inactive",
       "weekly": [
         1,
-        1,
+        0,
         0,
         0,
         1,
@@ -3443,13 +3443,13 @@
         },
         {
           "message": "다이얼로그 패널 이미지 추가",
-          "time": "41일 전",
+          "time": "42일 전",
           "sha": "e4ef150",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/e4ef1502ec5d78899bd2d5751542f927817bd6aa"
         },
         {
           "message": "장수풍뎅이 NPC 이미지 추가",
-          "time": "48일 전",
+          "time": "49일 전",
           "sha": "adf0dc6",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/adf0dc690dcfa226f65ff66b9ac4f72ce9c13ada"
         }
@@ -3625,8 +3625,8 @@
       "status": "watch",
       "weekly": [
         2,
-        9,
-        4,
+        10,
+        3,
         0,
         0,
         0,
@@ -3659,7 +3659,7 @@
         },
         {
           "message": "[fix] 치트엔진 Input 인식되지 않는 버그 수정",
-          "time": "34일 전",
+          "time": "35일 전",
           "sha": "6cf7082",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/6cf7082ec11eac53a0dc8658ce844c9c639eeaf6"
         }
@@ -3841,7 +3841,7 @@
         },
         {
           "message": "[Feat] 대화창 UI 및 아이템 아이콘 추가",
-          "time": "35일 전",
+          "time": "36일 전",
           "sha": "c9c79df",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/c9c79df52e2c28b053bf099cafb95cdaa07353bc"
         },
@@ -3989,8 +3989,8 @@
       "status": "inactive",
       "weekly": [
         3,
-        17,
-        4,
+        18,
+        3,
         0,
         0,
         21,
@@ -4091,7 +4091,7 @@
       "commits": 0,
       "semesterCommits": 17,
       "activeDays": 0,
-      "lastCommit": "10일 전",
+      "lastCommit": "11일 전",
       "status": "inactive",
       "weekly": [
         4,
@@ -4105,7 +4105,7 @@
       "recent": [
         {
           "message": "[feat] 퍼즐 벽화 벽 3D 리소스 추가",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "40daaea",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/40daaeaccc4f6d7ae113154e121adf85527a97f0"
         },
@@ -4290,8 +4290,8 @@
       "weekly": [
         8,
         14,
-        5,
-        4,
+        6,
+        3,
         6,
         17,
         24
@@ -4589,8 +4589,8 @@
       "status": "inactive",
       "weekly": [
         6,
-        11,
-        5,
+        12,
+        4,
         0,
         0,
         6,
@@ -4750,8 +4750,8 @@
         6,
         13,
         2,
-        8,
-        7,
+        9,
+        6,
         6,
         0
       ],
@@ -4800,12 +4800,12 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        9,
+        8,
         2,
         3,
         8,
-        1,
-        4,
+        2,
+        3,
         2
       ],
       "recent": [
