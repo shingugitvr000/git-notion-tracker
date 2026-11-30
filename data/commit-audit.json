@@ -1,11 +1,379 @@
 {
-  "updatedAt": "2026. 11. 30. 10:50",
+  "updatedAt": "2026. 11. 30. 20:05",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "4ee505c4738e220cd011129992d0cb77e8d4f9b1",
+      "message": "수정 수정",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/4ee505c4738e220cd011129992d0cb77e8d4f9b1",
+      "date": "2026-11-30T10:51:26Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 1,
+        "additions": 35,
+        "deletions": 0,
+        "meaningful_change": 35,
+        "meaningful_file_count": 1,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "9d6a2af6847bd41a05c22a0877dcaa00baaf41eb",
+      "message": "런 매니저 연결 및 코드 생성",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/9d6a2af6847bd41a05c22a0877dcaa00baaf41eb",
+      "date": "2026-11-30T10:19:21Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 43,
+        "additions": 758,
+        "deletions": 3313,
+        "meaningful_change": 4009,
+        "meaningful_file_count": 25,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "a29e0d23350bbfe50847163f44cff7e7873142c5",
+      "message": "상점 시스템 수정",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/a29e0d23350bbfe50847163f44cff7e7873142c5",
+      "date": "2026-11-30T08:26:39Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 16,
+        "additions": 520,
+        "deletions": 0,
+        "meaningful_change": 478,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "0a0863ae02fe2fef90407d62f76e9fa54627824d",
+      "message": "[Feat] 부착탄 발사시 더 강한 반동",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/0a0863ae02fe2fef90407d62f76e9fa54627824d",
+      "date": "2026-11-30T08:16:17Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 67,
+        "deletions": 14,
+        "meaningful_change": 81,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "a81c7aad617f66f29790538e20c50946ca913981",
+      "message": "[Feat] 테스트 씬 저장",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/a81c7aad617f66f29790538e20c50946ca913981",
+      "date": "2026-11-30T08:07:42Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 19,
+        "deletions": 1140,
+        "meaningful_change": 1159,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "1e2d3c28d653153d09e9a62f7866067fd988dd46",
+      "message": "[Fix] 부착탄 지속딜 간격 너프",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/1e2d3c28d653153d09e9a62f7866067fd988dd46",
+      "date": "2026-11-30T08:04:39Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 1,
+        "additions": 1,
+        "deletions": 1,
+        "meaningful_change": 2,
+        "meaningful_file_count": 1,
+        "suspicious_score": 50,
+        "judgment": "확인필요"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "3adb1d253507ee6eae11b47cadfe8d54e904bbd8",
+      "message": "[Feat] 부착탄 미니건 업그레이드에 반영",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/3adb1d253507ee6eae11b47cadfe8d54e904bbd8",
+      "date": "2026-11-30T08:01:57Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 1,
+        "additions": 270,
+        "deletions": 0,
+        "meaningful_change": 270,
+        "meaningful_file_count": 1,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "8d10b146b5089470f2625ad0ec27d38da4067d3c",
+      "message": "[Feat] 부착탄 폭발 반경 삽입",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/8d10b146b5089470f2625ad0ec27d38da4067d3c",
+      "date": "2026-11-30T07:56:05Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 8,
+        "additions": 6183,
+        "deletions": 30,
+        "meaningful_change": 6206,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "010d250dcb60cb6bc150bba87bd67e965c54f07a",
+      "message": "[Feat] 부착탄 미니건 전용 파티클 생성, 인스펙터 적용",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/010d250dcb60cb6bc150bba87bd67e965c54f07a",
+      "date": "2026-11-30T07:43:51Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 10,
+        "additions": 10217,
+        "deletions": 69,
+        "meaningful_change": 10257,
+        "meaningful_file_count": 6,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "1164e1e788d8962da0f4020b2d5004de754b1d1f",
+      "message": "[Fix] 오브젝트 위치 수정",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/1164e1e788d8962da0f4020b2d5004de754b1d1f",
+      "date": "2026-11-30T07:16:28Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": "ahyun04",
+      "gitAuthorName": "ahyun04",
+      "gitAuthorEmail": "ahyun125@g.shingu.ac.kr",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 2,
+        "additions": 21,
+        "deletions": 1,
+        "meaningful_change": 22,
+        "meaningful_file_count": 2,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "c69ef2939bf5153f26291b9d379dbfac2bf9bfc6",
+      "message": "Merge pull request #124 from JungYS24/develop",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/c69ef2939bf5153f26291b9d379dbfac2bf9bfc6",
+      "date": "2026-11-30T07:07:04Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 300,
+        "additions": 81645,
+        "deletions": 70694,
+        "meaningful_change": 28147,
+        "meaningful_file_count": 181,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 B반 6팀",
+      "repo": "tjd6356-afk/2-_-",
+      "branch": "main",
+      "sha": "fec285aac3cfacf7effc77a075eeba865e4bc3e2",
+      "message": "[Feat] 부착탄 미니건 스크립트 생성",
+      "url": "https://github.com/tjd6356-afk/2-_-/commit/fec285aac3cfacf7effc77a075eeba865e4bc3e2",
+      "date": "2026-11-30T07:06:53Z",
+      "expectedGithub": "choyeonjung134",
+      "actualGithub": "rlfahtwkqdl",
+      "gitAuthorName": "rlfahtwkqdl",
+      "gitAuthorEmail": "hongjunsu87@gmail.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 9,
+        "additions": 950,
+        "deletions": 1712,
+        "meaningful_change": 2651,
+        "meaningful_file_count": 6,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 1팀",
+      "repo": "ahyun04/26TeamProject_2",
+      "branch": "main",
+      "sha": "adeab238642e2669d73ddf88ccbd16deac72613a",
+      "message": "[Fix] 조명, 맵 에셋 재 수정",
+      "url": "https://github.com/ahyun04/26TeamProject_2/commit/adeab238642e2669d73ddf88ccbd16deac72613a",
+      "date": "2026-11-30T06:41:51Z",
+      "expectedGithub": "ahyun04",
+      "actualGithub": null,
+      "gitAuthorName": "ahyun04",
+      "gitAuthorEmail": "ramaeil@gmail.com",
+      "verification": "unlinked",
+      "analysis": {
+        "changed_files": 4,
+        "additions": 111,
+        "deletions": 115,
+        "meaningful_change": 226,
+        "meaningful_file_count": 4,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 2팀",
+      "repo": "esuvean/PRESS-START_",
+      "branch": "main",
+      "sha": "8a12088c110e6232a44b9124c828849a1b3dc54b",
+      "message": "[Feat] 챕터5 미니게임 24 27 좀더 어렵게 바꿈",
+      "url": "https://github.com/esuvean/PRESS-START_/commit/8a12088c110e6232a44b9124c828849a1b3dc54b",
+      "date": "2026-11-30T06:23:05Z",
+      "expectedGithub": "esuvean",
+      "actualGithub": "esuvean",
+      "gitAuthorName": "esuvean",
+      "gitAuthorEmail": "esuvean@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 456,
+        "deletions": 39,
+        "meaningful_change": 495,
+        "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "79d951150bd7f6ae727e25c5206a6dd71ac36f2f",
+      "message": "[Chore] 스테이지 선택씬 콜라이더 크기 조절",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/79d951150bd7f6ae727e25c5206a6dd71ac36f2f",
+      "date": "2026-11-30T04:00:12Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 3,
+        "additions": 1,
+        "deletions": 32,
+        "meaningful_change": 2,
+        "meaningful_file_count": 1,
+        "suspicious_score": 35,
+        "judgment": "확인필요"
+      }
+    },
+    {
+      "projectName": "2학년 3팀",
+      "repo": "jinjooyoung/DUAL-DUEL",
+      "branch": "main",
+      "sha": "b079f727d0b4152602b2ded0776928ba0dee117d",
+      "message": "[Chore] 웹빌드 0.7.0",
+      "url": "https://github.com/jinjooyoung/DUAL-DUEL/commit/b079f727d0b4152602b2ded0776928ba0dee117d",
+      "date": "2026-11-30T02:02:29Z",
+      "expectedGithub": "jinjooyoung",
+      "actualGithub": "jinjooyoung",
+      "gitAuthorName": "jinjooyoung",
+      "gitAuthorEmail": "jjy26297449@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 5,
+        "additions": 32,
+        "deletions": 1,
+        "meaningful_change": 0,
+        "meaningful_file_count": 0,
+        "suspicious_score": 80,
+        "judgment": "뻥의심"
+      }
+    },
     {
       "projectName": "2학년 3팀",
       "repo": "jinjooyoung/DUAL-DUEL",
@@ -237,6 +605,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "a6673530ee97eb44c46a4337f4f617d9872d32ad",
+      "message": "[Feat] NPC 대화 목소리·폭탄 폭발 효과음 추가 및 마룡의 심장 아이콘 연결 (#123)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/a6673530ee97eb44c46a4337f4f617d9872d32ad",
+      "date": "2026-11-29T17:18:25Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 87,
+        "additions": 1431,
+        "deletions": 9,
+        "meaningful_change": 802,
+        "meaningful_file_count": 48,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 6팀",
       "repo": "jeonghyerin002/2026_2TeamProject",
       "branch": "main",
@@ -260,6 +651,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "1aa2327c2fc024bfcaf0079438d11b2e662556e2",
+      "message": "Merge pull request #122 from JungYS24/Fix/PlayerFig2",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/1aa2327c2fc024bfcaf0079438d11b2e662556e2",
+      "date": "2026-11-29T16:59:20Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 28,
+        "additions": 1044,
+        "deletions": 125,
+        "meaningful_change": 829,
+        "meaningful_file_count": 25,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 6팀",
       "repo": "jeonghyerin002/2026_2TeamProject",
       "branch": "main",
@@ -278,6 +692,29 @@
         "deletions": 3,
         "meaningful_change": 1009,
         "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "e178dbdea799cfffb18c991ddaee3eb5c7366ef0",
+      "message": "feat : 플레이어블 피규어 적용 및 도감, 설정창 ui 변경",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/e178dbdea799cfffb18c991ddaee3eb5c7366ef0",
+      "date": "2026-11-29T16:58:30Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 28,
+        "additions": 1044,
+        "deletions": 125,
+        "meaningful_change": 829,
+        "meaningful_file_count": 25,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -605,6 +1042,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "d64e76726244878b0653b70f25d9c6ba4ff09587",
+      "message": "[Feat] 개발자 키(madhatter) 보스전 입장 모드 (#121)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/d64e76726244878b0653b70f25d9c6ba4ff09587",
+      "date": "2026-11-29T14:27:39Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 984,
+        "deletions": 4,
+        "meaningful_change": 948,
+        "meaningful_file_count": 14,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "branch": "main",
@@ -720,6 +1180,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "0ca29dd9158fa5588e027d121e7a756ed2a8fd40",
+      "message": "[Feat] HUD 아이콘 6종 리뉴얼 (하트, 코인, 덱, 도감, 설정, 페퍼민트) (#120)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/0ca29dd9158fa5588e027d121e7a756ed2a8fd40",
+      "date": "2026-11-29T13:12:27Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 8,
+        "additions": 40,
+        "deletions": 27,
+        "meaningful_change": 24,
+        "meaningful_file_count": 6,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 1팀",
       "repo": "suyan05/PharaohCube",
       "branch": "main",
@@ -761,6 +1244,52 @@
         "deletions": 4,
         "meaningful_change": 4358,
         "meaningful_file_count": 20,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "d00c35b7a76f34c59836706f1f182e1490074a48",
+      "message": "Merge pull request #119 from JungYS24/Fix/Snack",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/d00c35b7a76f34c59836706f1f182e1490074a48",
+      "date": "2026-11-29T10:54:25Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 15,
+        "additions": 134,
+        "deletions": 50,
+        "meaningful_change": 184,
+        "meaningful_file_count": 15,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "f40af2337401ad2f0be66028145ffabebb7c60e3",
+      "message": "feat : 스낵 칸 정리 및 플레이어블 정리",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/f40af2337401ad2f0be66028145ffabebb7c60e3",
+      "date": "2026-11-29T10:53:30Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 15,
+        "additions": 134,
+        "deletions": 50,
+        "meaningful_change": 184,
+        "meaningful_file_count": 15,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -830,6 +1359,29 @@
         "deletions": 5,
         "meaningful_change": 721,
         "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "7cd9e8dddf9c4e233bf93bab5477e50e0b875547",
+      "message": "[Feat] 캐릭터 기능 develop 병합 (#104 충돌 해결) (#118)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/7cd9e8dddf9c4e233bf93bab5477e50e0b875547",
+      "date": "2026-11-29T09:06:53Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 14,
+        "additions": 157,
+        "deletions": 27,
+        "meaningful_change": 184,
+        "meaningful_file_count": 14,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -1410,6 +1962,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "bb3260c4c84f5a1f70356b4ee557b5c351cfe2d1",
+      "message": "feat : 바이옴 변경안",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/bb3260c4c84f5a1f70356b4ee557b5c351cfe2d1",
+      "date": "2026-11-28T08:48:18Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 305,
+        "deletions": 5,
+        "meaningful_change": 16,
+        "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 6팀",
       "repo": "jeonghyerin002/2026_2TeamProject",
       "branch": "main",
@@ -1801,6 +2376,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "bcc9add7d8e731fb35a974365b0799c2a8ae8d1c",
+      "message": "[Feat] 전리품 보상 1차 구현 (루트 테이블 v2·선택지 UI·보상 아이콘)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/bcc9add7d8e731fb35a974365b0799c2a8ae8d1c",
+      "date": "2026-11-27T16:53:32Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "ys47497568@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 91,
+        "additions": 7951,
+        "deletions": 476,
+        "meaningful_change": 3374,
+        "meaningful_file_count": 54,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "branch": "main",
@@ -1865,6 +2463,29 @@
         "deletions": 58,
         "meaningful_change": 66,
         "meaningful_file_count": 2,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "e4820389a53afc9a3933acce10076c3c1efce235",
+      "message": "[Feat] 스낵·위성·족보 티켓 아이콘 고딕 리뉴얼 교체 (#117)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/e4820389a53afc9a3933acce10076c3c1efce235",
+      "date": "2026-11-27T13:30:37Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 40,
+        "additions": 525,
+        "deletions": 135,
+        "meaningful_change": 80,
+        "meaningful_file_count": 20,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -2031,6 +2652,52 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "896744280033845905f1fd5cdc4c2b49a21fda46",
+      "message": "Merge pull request #115 from JungYS24/Fix/GameEffect",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/896744280033845905f1fd5cdc4c2b49a21fda46",
+      "date": "2026-11-27T08:10:54Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 47,
+        "additions": 9730,
+        "deletions": 101,
+        "meaningful_change": 1592,
+        "meaningful_file_count": 29,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "d27a878ddd83dfbf50eaa7ce1cbb08b5e0a45cb7",
+      "message": "feat : 차원문 이펙트 및 연기 변경",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/d27a878ddd83dfbf50eaa7ce1cbb08b5e0a45cb7",
+      "date": "2026-11-27T08:09:53Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 17,
+        "additions": 3746,
+        "deletions": 50,
+        "meaningful_change": 270,
+        "meaningful_file_count": 12,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 2팀",
       "repo": "esuvean/PRESS-START_",
       "branch": "main",
@@ -2072,6 +2739,29 @@
         "deletions": 6603,
         "meaningful_change": 23795,
         "meaningful_file_count": 30,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "648281d0486abedad91798298e42254ebcf4c40a",
+      "message": "feat : 보스 끝",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/648281d0486abedad91798298e42254ebcf4c40a",
+      "date": "2026-11-27T07:06:22Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 33,
+        "additions": 5986,
+        "deletions": 53,
+        "meaningful_change": 1326,
+        "meaningful_file_count": 20,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -2238,6 +2928,75 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "9eb5c2b462aa2252c7819182a0453c867f6c3d38",
+      "message": "Merge branch 'develop' of https://github.com/JungYS24/Tricky-Yacht into develop",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/9eb5c2b462aa2252c7819182a0453c867f6c3d38",
+      "date": "2026-11-26T18:59:53Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 83,
+        "additions": 2057,
+        "deletions": 1181,
+        "meaningful_change": 703,
+        "meaningful_file_count": 57,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "e368efc96d2e0f42158d8a6e3b4678b6ff8d57ab",
+      "message": "feat : 보스연출 2페이지",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/e368efc96d2e0f42158d8a6e3b4678b6ff8d57ab",
+      "date": "2026-11-26T18:59:25Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 17,
+        "additions": 1553,
+        "deletions": 113,
+        "meaningful_change": 661,
+        "meaningful_file_count": 14,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "b6dc028c53f90c5538b159509a3285615b5f1e46",
+      "message": "[Feat] 유적·정글 몬스터 256 IDLE 리워크 교체 (#114)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/b6dc028c53f90c5538b159509a3285615b5f1e46",
+      "date": "2026-11-26T18:28:18Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 83,
+        "additions": 2057,
+        "deletions": 1181,
+        "meaningful_change": 703,
+        "meaningful_file_count": 57,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
@@ -2279,6 +3038,52 @@
         "deletions": 79,
         "meaningful_change": 417,
         "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "bc16b9a42aed282625cebd2cda2216aa7d608380",
+      "message": "Merge pull request #113 from JungYS24/Fix/BossEffect3",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/bc16b9a42aed282625cebd2cda2216aa7d608380",
+      "date": "2026-11-26T13:22:16Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 13,
+        "additions": 1956,
+        "deletions": 50,
+        "meaningful_change": 466,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "a7af240a3e4e17f6ce48110638bc63d6b708846f",
+      "message": "feat : 보스 2페이즈",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/a7af240a3e4e17f6ce48110638bc63d6b708846f",
+      "date": "2026-11-26T13:20:50Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 13,
+        "additions": 1956,
+        "deletions": 50,
+        "meaningful_change": 466,
+        "meaningful_file_count": 9,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -2371,6 +3176,52 @@
         "deletions": 0,
         "meaningful_change": 12514,
         "meaningful_file_count": 32,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "67c84daddd3a83b638987ff03ff64b24bdefb410",
+      "message": "Merge pull request #112 from JungYS24/Fix/BossEffect2",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/67c84daddd3a83b638987ff03ff64b24bdefb410",
+      "date": "2026-11-25T16:55:14Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 1900,
+        "deletions": 49,
+        "meaningful_change": 636,
+        "meaningful_file_count": 23,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "ff538c95c64a86003ae2d974518ded5453d90812",
+      "message": "feat : 각성연출(애니메이션 새로 넣음)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/ff538c95c64a86003ae2d974518ded5453d90812",
+      "date": "2026-11-25T16:54:08Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 1900,
+        "deletions": 49,
+        "meaningful_change": 636,
+        "meaningful_file_count": 23,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -2486,6 +3337,29 @@
         "deletions": 771,
         "meaningful_change": 1996,
         "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "7db8ae655de1f7b08012f4afa14953f3502b73af",
+      "message": "[Feat] UI 리뉴얼(설정 팝업·쿠폰·게임 오버·전리품·도감) 및 악마 주사위 파괴 애니메이션 (#111)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/7db8ae655de1f7b08012f4afa14953f3502b73af",
+      "date": "2026-11-25T13:21:11Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 97,
+        "additions": 5432,
+        "deletions": 46,
+        "meaningful_change": 758,
+        "meaningful_file_count": 54,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -2813,6 +3687,75 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "117554fc3abdc2402b6c7147a0f0db4c349d6a0f",
+      "message": "Merge pull request #110 from JungYS24/Fix/BossEffect",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/117554fc3abdc2402b6c7147a0f0db4c349d6a0f",
+      "date": "2026-11-24T16:22:25Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 50,
+        "additions": 2983,
+        "deletions": 70,
+        "meaningful_change": 1044,
+        "meaningful_file_count": 32,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "d8a159987cdae0a012eea5f36cfdde43c67a49f1",
+      "message": "feat : 보스 연출2(1페이즈)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/d8a159987cdae0a012eea5f36cfdde43c67a49f1",
+      "date": "2026-11-24T16:20:56Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 25,
+        "additions": 1560,
+        "deletions": 10,
+        "meaningful_change": 281,
+        "meaningful_file_count": 15,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "2a0ac54728ccca3b2b3dab12128ef700a179b738",
+      "message": "feat : 저주 주사위 연기 변경 및 보스 연출1단계",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/2a0ac54728ccca3b2b3dab12128ef700a179b738",
+      "date": "2026-11-24T15:35:47Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 28,
+        "additions": 1428,
+        "deletions": 65,
+        "meaningful_change": 773,
+        "meaningful_file_count": 20,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "3학년 1팀",
       "repo": "ahyun04/26TeamProject_2",
       "branch": "main",
@@ -2992,6 +3935,29 @@
         "deletions": 137,
         "meaningful_change": 1082,
         "meaningful_file_count": 3,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "8fe2cd488f477dd6308c8359cbaa09ba665d0c88",
+      "message": "[Feat] 악마주사위 아이들 애니메이션·보스전 BGM·효과음 및 타락 연출 (#109)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/8fe2cd488f477dd6308c8359cbaa09ba665d0c88",
+      "date": "2026-11-24T08:25:47Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 56,
+        "additions": 2059,
+        "deletions": 17,
+        "meaningful_change": 758,
+        "meaningful_file_count": 31,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -3480,6 +4446,52 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "25803ceb50f74bff39ffc17714b8ab19ad0b1f7f",
+      "message": "Merge pull request #108 from JungYS24/Fix/PlayerFig",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/25803ceb50f74bff39ffc17714b8ab19ad0b1f7f",
+      "date": "2026-11-23T13:49:35Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 9,
+        "additions": 38,
+        "deletions": 15,
+        "meaningful_change": 53,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "2699cc182f6949b812d8174065a3726ec6e32fb6",
+      "message": "feat : 피규어 저장 및 아이콘 넣기",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/2699cc182f6949b812d8174065a3726ec6e32fb6",
+      "date": "2026-11-23T13:46:35Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 9,
+        "additions": 38,
+        "deletions": 15,
+        "meaningful_change": 53,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
       "branch": "main",
@@ -3613,6 +4625,29 @@
         "deletions": 5,
         "meaningful_change": 4025,
         "meaningful_file_count": 20,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "9fc55a5b8ae5d483ed6db24542b0a3f887ed9ce7",
+      "message": "[Feat] 피규어 데이터·로컬라이제이션 최신화 및 신규 피규어 5종 (#107)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/9fc55a5b8ae5d483ed6db24542b0a3f887ed9ce7",
+      "date": "2026-11-23T10:53:36Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 128,
+        "additions": 808,
+        "deletions": 425,
+        "meaningful_change": 1129,
+        "meaningful_file_count": 122,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -4331,6 +5366,52 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "14c312a9275510cde9911b707ea25bad352677a8",
+      "message": "Merge pull request #106 from JungYS24/Fix/BoomDice2",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/14c312a9275510cde9911b707ea25bad352677a8",
+      "date": "2026-11-22T15:56:52Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 63,
+        "additions": 3840,
+        "deletions": 27,
+        "meaningful_change": 538,
+        "meaningful_file_count": 35,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "be98ff6c644c61fbeed64c8aa435d7a096e80ca4",
+      "message": "feat : 폭탄 주사위 연출 및 설명 변경",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/be98ff6c644c61fbeed64c8aa435d7a096e80ca4",
+      "date": "2026-11-22T15:55:50Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 63,
+        "additions": 3840,
+        "deletions": 27,
+        "meaningful_change": 538,
+        "meaningful_file_count": 35,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
@@ -4533,6 +5614,52 @@
         "deletions": 0,
         "meaningful_change": 5455,
         "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "038fa336e97a832bb78cdbc0d41346a341326b86",
+      "message": "Merge pull request #105 from JungYS24/Fix/BoomDice2",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/038fa336e97a832bb78cdbc0d41346a341326b86",
+      "date": "2026-11-22T12:11:18Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 201,
+        "deletions": 77,
+        "meaningful_change": 176,
+        "meaningful_file_count": 26,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "4b8788bb1c8dd0b73ff8c7b3c2020fb80ea45cd6",
+      "message": "feat : 피규어 설명 수정 및 폭탄 다이스 추가",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4b8788bb1c8dd0b73ff8c7b3c2020fb80ea45cd6",
+      "date": "2026-11-22T12:10:14Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 29,
+        "additions": 201,
+        "deletions": 77,
+        "meaningful_change": 176,
+        "meaningful_file_count": 26,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -4791,6 +5918,52 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "4872409109b7ccfb280b78931ddedd5dd9a49325",
+      "message": "Merge pull request #102 from JungYS24/Fix/BoomDice",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4872409109b7ccfb280b78931ddedd5dd9a49325",
+      "date": "2026-11-21T17:35:51Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 32,
+        "additions": 1166,
+        "deletions": 41,
+        "meaningful_change": 330,
+        "meaningful_file_count": 23,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "4e02657653676830de147916c931354595067cfb",
+      "message": "feat : 스낵 중복 및 페퍼민트 씬 조절",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4e02657653676830de147916c931354595067cfb",
+      "date": "2026-11-21T17:34:59Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 32,
+        "additions": 1166,
+        "deletions": 41,
+        "meaningful_change": 330,
+        "meaningful_file_count": 23,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
@@ -4947,6 +6120,29 @@
         "deletions": 1429,
         "meaningful_change": 1448,
         "meaningful_file_count": 2,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "e6c64932fb741031c2a7da57af9cfb0cc280cbc2",
+      "message": "[Feat] NPC·초원 몬스터 256 IDLE 리워크, 숲 배경·캐릭터 선택 화면 개선 (#101)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/e6c64932fb741031c2a7da57af9cfb0cc280cbc2",
+      "date": "2026-11-21T12:10:19Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 70,
+        "additions": 1075,
+        "deletions": 549,
+        "meaningful_change": 644,
+        "meaningful_file_count": 55,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -13278,6 +14474,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "0202537497dea0668951df86e2193d58a356e622",
+      "message": "[Feat] 몬스터 시트 해상도 리워크 및 해상도 체크 씬 (#100)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/0202537497dea0668951df86e2193d58a356e622",
+      "date": "2026-11-16T10:37:52Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 78,
+        "additions": 3201,
+        "deletions": 424,
+        "meaningful_change": 1689,
+        "meaningful_file_count": 48,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 B반 6팀",
       "repo": "tjd6356-afk/2-_-",
       "branch": "main",
@@ -17211,6 +18430,52 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "75d539de243f96bc4d901613c18714f4475ef004",
+      "message": "Merge pull request #99 from JungYS24/Fix/ManagerFix2",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/75d539de243f96bc4d901613c18714f4475ef004",
+      "date": "2026-11-13T12:04:39Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 42,
+        "additions": 2780,
+        "deletions": 2471,
+        "meaningful_change": 5223,
+        "meaningful_file_count": 25,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "6095a57522325d12c93b0f5aabbaf1c93b0bfea7",
+      "message": "feat : 다이스 매니저 분리 및 파일 나누기",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/6095a57522325d12c93b0f5aabbaf1c93b0bfea7",
+      "date": "2026-11-13T12:02:15Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 42,
+        "additions": 2780,
+        "deletions": 2471,
+        "meaningful_change": 5223,
+        "meaningful_file_count": 25,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 B반 6팀",
       "repo": "tjd6356-afk/2-_-",
       "branch": "main",
@@ -17809,6 +19074,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "3e0cf93ed0adbb4bd6b691bc44682ced52417c11",
+      "message": "[Feat] 조우자·플레이어블 256 리워크 및 UI 리워크",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/3e0cf93ed0adbb4bd6b691bc44682ced52417c11",
+      "date": "2026-11-12T15:05:22Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 39,
+        "additions": 782,
+        "deletions": 566,
+        "meaningful_change": 197,
+        "meaningful_file_count": 24,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "3학년 4팀",
       "repo": "yuseongmok/Delivery-service",
       "branch": "main",
@@ -17988,6 +19276,52 @@
         "deletions": 2007,
         "meaningful_change": 13763,
         "meaningful_file_count": 48,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "b5f91be3f6045f39c76a6cf78a20f41c06477ace",
+      "message": "Merge pull request #97 from JungYS24/Fix/ManagerFix",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/b5f91be3f6045f39c76a6cf78a20f41c06477ace",
+      "date": "2026-11-12T10:44:35Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 51,
+        "additions": 3573,
+        "deletions": 8,
+        "meaningful_change": 1156,
+        "meaningful_file_count": 30,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "4e3498ad2ba726a56ecfb582d7ab921462e87033",
+      "message": "feat : 몬스터 이미지 및 주사위 테이블 수정 (ui 테스트)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4e3498ad2ba726a56ecfb582d7ab921462e87033",
+      "date": "2026-11-12T10:42:37Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 51,
+        "additions": 3573,
+        "deletions": 8,
+        "meaningful_change": 1156,
+        "meaningful_file_count": 30,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -20178,6 +21512,75 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "641ce32c7896309444b5fa0bbc52e9fc5830e178",
+      "message": "Merge pull request #96 from JungYS24/Fix/ManagerFix",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/641ce32c7896309444b5fa0bbc52e9fc5830e178",
+      "date": "2026-11-09T15:47:27Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "85083646+dlckdddbs@users.noreply.github.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 45,
+        "additions": 1812,
+        "deletions": 3011,
+        "meaningful_change": 4762,
+        "meaningful_file_count": 33,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "38c6364d3a61a30c3c137b0901037e5f06ff7ad5",
+      "message": "feat : 옛날 튜토리얼 삭제",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/38c6364d3a61a30c3c137b0901037e5f06ff7ad5",
+      "date": "2026-11-09T15:41:17Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 35,
+        "deletions": 1311,
+        "meaningful_change": 1299,
+        "meaningful_file_count": 17,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "eecb3e16f804cd14ef0bf3a230bbf89b3067db31",
+      "message": "feat : 여정 주사위및 상점 상인 모습 분리",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/eecb3e16f804cd14ef0bf3a230bbf89b3067db31",
+      "date": "2026-11-09T14:47:52Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 10,
+        "additions": 430,
+        "deletions": 409,
+        "meaningful_change": 837,
+        "meaningful_file_count": 9,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "1학년 B반 6팀",
       "repo": "tjd6356-afk/2-_-",
       "branch": "main",
@@ -20495,6 +21898,29 @@
         "deletions": 446,
         "meaningful_change": 1608,
         "meaningful_file_count": 31,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "dedbcc93bb6136cbf381a06bfd7a48d0630651f1",
+      "message": "FIx : 스크립트 역할 분리",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/dedbcc93bb6136cbf381a06bfd7a48d0630651f1",
+      "date": "2026-11-09T11:58:25Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 1471,
+        "deletions": 1415,
+        "meaningful_change": 2874,
+        "meaningful_file_count": 16,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -22064,6 +23490,29 @@
       }
     },
     {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "34ec68bd4c0679a715d935d462b02bbd000b8659",
+      "message": "feat : 조우자 수정",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/34ec68bd4c0679a715d935d462b02bbd000b8659",
+      "date": "2026-11-06T16:19:58Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "dlckdddbs",
+      "gitAuthorName": "dlckdddbs",
+      "gitAuthorEmail": "booms5@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 27,
+        "additions": 874,
+        "deletions": 59,
+        "meaningful_change": 494,
+        "meaningful_file_count": 23,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
       "projectName": "2학년 1팀",
       "repo": "suyan05/PharaohCube",
       "branch": "main",
@@ -22749,6 +24198,29 @@
         "deletions": 11,
         "meaningful_change": 157,
         "meaningful_file_count": 8,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "381ba65223f7cb0014f74772238a6518e4dcdd78",
+      "message": "[Feat] 바이옴 6개 구조 및 비차원 최종보스(악마주사위) 임시 구현 (#95)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/381ba65223f7cb0014f74772238a6518e4dcdd78",
+      "date": "2026-11-05T14:37:51Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 35,
+        "additions": 660,
+        "deletions": 104,
+        "meaningful_change": 606,
+        "meaningful_file_count": 30,
         "suspicious_score": 0,
         "judgment": "정상"
       }
@@ -23784,6 +25256,29 @@
         "deletions": 54416,
         "meaningful_change": 281669,
         "meaningful_file_count": 156,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 4팀",
+      "repo": "JungYS24/Tricky-Yacht",
+      "branch": "main",
+      "sha": "422feb56de4c6949284ffafa645c2a0919151838",
+      "message": "[Feat] 스팀 데모 임시 밸런싱 v1 (#94)",
+      "url": "https://github.com/JungYS24/Tricky-Yacht/commit/422feb56de4c6949284ffafa645c2a0919151838",
+      "date": "2026-11-03T13:40:54Z",
+      "expectedGithub": "JungYS24",
+      "actualGithub": "JungYS24",
+      "gitAuthorName": "JungYoonSung",
+      "gitAuthorEmail": "127703516+JungYS24@users.noreply.github.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 175,
+        "additions": 2121,
+        "deletions": 863,
+        "meaningful_change": 2545,
+        "meaningful_file_count": 153,
         "suspicious_score": 0,
         "judgment": "정상"
       }
