@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 06. 03:38",
+  "updatedAt": "2026. 12. 06. 09:46",
   "students": [
     {
       "name": "2학년 1팀",
@@ -50,7 +50,7 @@
         },
         {
           "message": "[Fix]맵 배치 수정",
-          "time": "40일 전",
+          "time": "41일 전",
           "sha": "8a6722c",
           "url": "https://github.com/suyan05/PharaohCube/commit/8a6722c485e74bffff25d3bc1eab00fc639458d3"
         }
@@ -68,8 +68,8 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        7,
-        9,
+        10,
+        6,
         5,
         14,
         8,
@@ -250,7 +250,7 @@
         },
         {
           "message": "바스테트 오브젝트 추가",
-          "time": "23일 전",
+          "time": "24일 전",
           "sha": "3c95185",
           "url": "https://github.com/suyan05/PharaohCube/commit/3c95185b712d9ba0de5e08a58d191498806b98db"
         },
@@ -754,7 +754,7 @@
       "commits": 0,
       "semesterCommits": 58,
       "activeDays": 0,
-      "lastCommit": "91일 전",
+      "lastCommit": "92일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -768,19 +768,19 @@
       "recent": [
         {
           "message": "[Feat] 타이머 및 게임 종료 결과 UI 추가",
-          "time": "91일 전",
+          "time": "92일 전",
           "sha": "76b6ffc",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/76b6ffc6ae207ddeb3d48a586ee9ca4a598a1880"
         },
         {
           "message": "[Feat] 게임 종료 시스템 제작",
-          "time": "91일 전",
+          "time": "92일 전",
           "sha": "48bacc9",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/48bacc928caadc45515074a23ad65c3a07cce4eb"
         },
         {
           "message": "[Feat] Codex 작업 규칙 .md 파일 추가",
-          "time": "91일 전",
+          "time": "92일 전",
           "sha": "937188f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/937188f20e5cef253ba397ec6c0ffb74353fc80f"
         },
@@ -852,6 +852,112 @@
       ]
     },
     {
+      "name": "Woong1016 (실제 커밋 작성자)",
+      "id": "Woong1016",
+      "team": "3학년 4팀",
+      "github": "Woong1016",
+      "repo": "yuseongmok/Delivery-service",
+      "commits": 10,
+      "semesterCommits": 66,
+      "activeDays": 4,
+      "lastCommit": "오늘",
+      "status": "active",
+      "weekly": [
+        7,
+        3,
+        1,
+        8,
+        1,
+        4,
+        10
+      ],
+      "recent": [
+        {
+          "message": "[Feat] 4챕터 맵 나브메시 추가",
+          "time": "오늘",
+          "sha": "c9bbd44",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/c9bbd44455359327331ff268a6f10dbfd05a7e26"
+        },
+        {
+          "message": "[Fix] 경비병 3인 버그 수정 및 기능 보완",
+          "time": "어제",
+          "sha": "bb1ba9b",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/bb1ba9b48cea56247e3659d3b6237a764af9248a"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 4",
+          "time": "어제",
+          "sha": "39120d5",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/39120d54880fb6a972f6dca5872780908686187d"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 3",
+          "time": "어제",
+          "sha": "abfc5f0",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/abfc5f0146137c3d653f93f9266e2692b3df42d5"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 2",
+          "time": "어제",
+          "sha": "fabf715",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/fabf7159be2586d4d5d6e1e66d1642d25e2b8f7e"
+        }
+      ]
+    },
+    {
+      "name": "shingumingi (실제 커밋 작성자)",
+      "id": "shingumingi",
+      "team": "3학년 4팀",
+      "github": "shingumingi",
+      "repo": "yuseongmok/Delivery-service",
+      "commits": 6,
+      "semesterCommits": 41,
+      "activeDays": 5,
+      "lastCommit": "오늘",
+      "status": "active",
+      "weekly": [
+        2,
+        1,
+        4,
+        1,
+        1,
+        4,
+        6
+      ],
+      "recent": [
+        {
+          "message": "[Feat] 챕터3 납치 탈출 후 철창 추가",
+          "time": "오늘",
+          "sha": "dfa335b",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfa335b92aa0dabef72618b4cbca54cf652f62ab"
+        },
+        {
+          "message": "[Fix] 버그들 수정",
+          "time": "2일 전",
+          "sha": "dfe8c7e",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfe8c7ebf6484019d76c39e7c6f76e4b80431f05"
+        },
+        {
+          "message": "[Fix] 저장안했던거",
+          "time": "4일 전",
+          "sha": "3769a85",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/3769a85fbacfe49c75310c3f5844a66272834532"
+        },
+        {
+          "message": "[Fix] 경찰 제거 & UI 버그 수정 & 피자 한번에 3판 들수있게",
+          "time": "4일 전",
+          "sha": "f012d5d",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/f012d5dd99ca1387c75d747fc728148449b6f983"
+        },
+        {
+          "message": "[Feat] 납치 후 가게로 도망 구현",
+          "time": "5일 전",
+          "sha": "3f684a5",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/3f684a5354b927f4cffeb80dbead4855a1360363"
+        }
+      ]
+    },
+    {
       "name": "losieee (실제 커밋 작성자)",
       "id": "losieee",
       "team": "3학년 4팀",
@@ -905,112 +1011,6 @@
       ]
     },
     {
-      "name": "Woong1016 (실제 커밋 작성자)",
-      "id": "Woong1016",
-      "team": "3학년 4팀",
-      "github": "Woong1016",
-      "repo": "yuseongmok/Delivery-service",
-      "commits": 9,
-      "semesterCommits": 65,
-      "activeDays": 3,
-      "lastCommit": "오늘",
-      "status": "active",
-      "weekly": [
-        7,
-        3,
-        1,
-        8,
-        1,
-        4,
-        9
-      ],
-      "recent": [
-        {
-          "message": "[Fix] 경비병 3인 버그 수정 및 기능 보완",
-          "time": "오늘",
-          "sha": "bb1ba9b",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/bb1ba9b48cea56247e3659d3b6237a764af9248a"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 4",
-          "time": "어제",
-          "sha": "39120d5",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/39120d54880fb6a972f6dca5872780908686187d"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 3",
-          "time": "어제",
-          "sha": "abfc5f0",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/abfc5f0146137c3d653f93f9266e2692b3df42d5"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 2",
-          "time": "어제",
-          "sha": "fabf715",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/fabf7159be2586d4d5d6e1e66d1642d25e2b8f7e"
-        },
-        {
-          "message": "[Feat] 4챕터 스크립트 1",
-          "time": "어제",
-          "sha": "6f23ba4",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/6f23ba4c7102fd5dbc9e1c9a2ab152ad2ce6a12c"
-        }
-      ]
-    },
-    {
-      "name": "shingumingi (실제 커밋 작성자)",
-      "id": "shingumingi",
-      "team": "3학년 4팀",
-      "github": "shingumingi",
-      "repo": "yuseongmok/Delivery-service",
-      "commits": 5,
-      "semesterCommits": 40,
-      "activeDays": 4,
-      "lastCommit": "2일 전",
-      "status": "active",
-      "weekly": [
-        2,
-        1,
-        4,
-        1,
-        1,
-        4,
-        5
-      ],
-      "recent": [
-        {
-          "message": "[Fix] 버그들 수정",
-          "time": "2일 전",
-          "sha": "dfe8c7e",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfe8c7ebf6484019d76c39e7c6f76e4b80431f05"
-        },
-        {
-          "message": "[Fix] 저장안했던거",
-          "time": "4일 전",
-          "sha": "3769a85",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/3769a85fbacfe49c75310c3f5844a66272834532"
-        },
-        {
-          "message": "[Fix] 경찰 제거 & UI 버그 수정 & 피자 한번에 3판 들수있게",
-          "time": "4일 전",
-          "sha": "f012d5d",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/f012d5dd99ca1387c75d747fc728148449b6f983"
-        },
-        {
-          "message": "[Feat] 납치 후 가게로 도망 구현",
-          "time": "4일 전",
-          "sha": "3f684a5",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/3f684a5354b927f4cffeb80dbead4855a1360363"
-        },
-        {
-          "message": "[Fix] 레이싱 바리게이트 비활성화 안함",
-          "time": "6일 전",
-          "sha": "8bfeafa",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/8bfeafa6d2ebe61442e0e8a31f136534bddf7c60"
-        }
-      ]
-    },
-    {
       "name": "2학년 7팀",
       "id": "23jihwan",
       "team": "23jihwan",
@@ -1019,7 +1019,7 @@
       "commits": 3,
       "semesterCommits": 47,
       "activeDays": 1,
-      "lastCommit": "5일 전",
+      "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
         9,
@@ -1033,19 +1033,19 @@
       "recent": [
         {
           "message": "빌드파일 다시 올림",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         },
         {
           "message": "[Fix]카드 데이터 수정",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "fe71e0a",
           "url": "https://github.com/23jihwan/7_tim/commit/fe71e0a7cd533d7009b808c5da9020dbaed0f86a"
         },
@@ -1072,45 +1072,45 @@
       "commits": 2,
       "semesterCommits": 27,
       "activeDays": 1,
-      "lastCommit": "5일 전",
+      "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
         4,
         9,
         0,
         1,
-        1,
         2,
+        1,
         2
       ],
       "recent": [
         {
           "message": "[Feat] 2층 구현 완료",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "3cf405b",
           "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9"
         },
         {
           "message": "[Feat] 맵 디자인 리뉴얼 밸런스 조절",
-          "time": "5일 전",
+          "time": "6일 전",
           "sha": "7595271",
           "url": "https://github.com/23jihwan/7_tim/commit/7595271ea0bf9478222cd24d28194af61c5f1693"
         },
         {
           "message": "[Feat] 엘리트 보스 전투 보상 레시피 수정",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "a9c5847",
           "url": "https://github.com/23jihwan/7_tim/commit/a9c584743c873c28d4c82480fa6b2eeec197d06c"
         },
         {
           "message": "[Feat] 엘리트몬스터 2단계 조합법 레시피 보스 3단계 조합법 레시피 보상 구현 및 이벤트에서 2,3단계 조합 레시피 뜨게 구현",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "b4868de",
           "url": "https://github.com/23jihwan/7_tim/commit/b4868de24b2db3b6f784964c03b7aa8c4ca77c25"
         },
         {
           "message": "[Feat] 휴식방에서 카드제거 최대 3장까지 추가",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "427c722",
           "url": "https://github.com/23jihwan/7_tim/commit/427c722862433808aac65e4a7d41af7832506c6a"
         }
@@ -1257,19 +1257,19 @@
       "team": "2학년 2팀",
       "github": "flexinja99",
       "repo": "esuvean/PRESS-START_",
-      "commits": 2,
+      "commits": 1,
       "semesterCommits": 93,
-      "activeDays": 2,
+      "activeDays": 1,
       "lastCommit": "어제",
       "status": "active",
       "weekly": [
-        4,
-        4,
+        5,
+        3,
         0,
         10,
         6,
-        11,
-        2
+        12,
+        1
       ],
       "recent": [
         {
@@ -1280,25 +1280,25 @@
         },
         {
           "message": "[FEAT] 게임(스크립트)최적화 1차",
-          "time": "6일 전",
+          "time": "7일 전",
           "sha": "71a71a2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208"
         },
         {
           "message": "[FEAT] 팝업 데이터 초기화 2",
-          "time": "7일 전",
+          "time": "8일 전",
           "sha": "539f31d",
           "url": "https://github.com/esuvean/PRESS-START_/commit/539f31db48f7f56829f484198c6cd980bac47e3d"
         },
         {
           "message": "[FEAT] 팝업 카테고리 배치",
-          "time": "7일 전",
+          "time": "8일 전",
           "sha": "cd7d28a",
           "url": "https://github.com/esuvean/PRESS-START_/commit/cd7d28afb1a0d55b78f4af05d26d4723a12476c5"
         },
         {
           "message": "[FEAT] 팝업 배치 초기화 데이터 초기화",
-          "time": "7일 전",
+          "time": "8일 전",
           "sha": "38c61fc",
           "url": "https://github.com/esuvean/PRESS-START_/commit/38c61fca4dffee8e6a438e8b520f7aae8a2dc78b"
         }
@@ -1313,7 +1313,7 @@
       "commits": 1,
       "semesterCommits": 18,
       "activeDays": 1,
-      "lastCommit": "4일 전",
+      "lastCommit": "5일 전",
       "status": "watch",
       "weekly": [
         2,
@@ -1327,7 +1327,7 @@
       "recent": [
         {
           "message": "[feat] 모니터 부수기 시트 제작(시트 1,2 이어집니다)",
-          "time": "4일 전",
+          "time": "5일 전",
           "sha": "e3e51fe",
           "url": "https://github.com/esuvean/PRESS-START_/commit/e3e51fefe89d2318239bd7fa97451debf6f6acd3"
         },
@@ -1975,7 +1975,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -2022,13 +2022,13 @@
         },
         {
           "message": "[13]11.20일자 할당량 최종 수정",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "a346393",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/a3463932c522aa461e7b6d5a598a09ada1030b05"
         },
         {
           "message": "[12]나머지 ui",
-          "time": "15일 전",
+          "time": "16일 전",
           "sha": "36ae10b",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/36ae10b93be1c302caa7b4fed03b3e983ad5d1f9"
         }
@@ -2613,7 +2613,7 @@
       "commits": 0,
       "semesterCommits": 28,
       "activeDays": 0,
-      "lastCommit": "39일 전",
+      "lastCommit": "40일 전",
       "status": "inactive",
       "weekly": [
         6,
@@ -2627,7 +2627,7 @@
       "recent": [
         {
           "message": "[Feat] 공격시 데미지 UI 추가",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "f04e30e",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/f04e30e0864b569dba3a4a66fbfeaefbd3f3654b"
         },
@@ -2666,7 +2666,7 @@
       "commits": 0,
       "semesterCommits": 11,
       "activeDays": 0,
-      "lastCommit": "39일 전",
+      "lastCommit": "40일 전",
       "status": "inactive",
       "weekly": [
         6,
@@ -2680,31 +2680,31 @@
       "recent": [
         {
           "message": "Merge branch 'main' of https://github.com/qkrgml59/2026_2_TeamProject",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "6333835",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/63338356b00ee5260c0ff936fa116618be7a34b4"
         },
         {
           "message": "Merge team MapTest tilemap history into local prototype",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "a2e2900",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/a2e2900c53966ab4a272fe257c67b6cde7916c9f"
         },
         {
           "message": "[Fix] 새 게임 시작 씬을 MapTest로 변경",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "c5718a2",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c5718a2fbda53d59de9fa6a558aeb3eec3cbd31f"
         },
         {
           "message": "[Fix] MapTest에서 슬라이딩 비활성화",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "04e1673",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/04e1673226b1724253f244785b76f4896df905aa"
         },
         {
           "message": "[Feat] 지도 및 구역 이동, char2로 신규 캐릭터 전환 추가",
-          "time": "39일 전",
+          "time": "40일 전",
           "sha": "e0517d4",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e0517d4b41308bc74d5b2048ddbe8e7346f8797e"
         }
@@ -2869,7 +2869,7 @@
       "lastCommit": "6일 전",
       "status": "watch",
       "weekly": [
-        8,
+        6,
         0,
         1,
         8,
@@ -2998,13 +2998,13 @@
         },
         {
           "message": "[FEAT] 티켓 이펙트 마무리",
-          "time": "124일 전",
+          "time": "125일 전",
           "sha": "aa723aa",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/aa723aa30cb827a4cca7b3ac9de5f385c0cfd53f"
         },
         {
           "message": "[feat] 티켓 이펙트 연출",
-          "time": "125일 전",
+          "time": "126일 전",
           "sha": "4c7c0ae",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4c7c0ae1fc7c873b5124572990746f97d0f2978d"
         },
@@ -3267,8 +3267,8 @@
       "lastCommit": "오늘",
       "status": "active",
       "weekly": [
-        17,
-        24,
+        18,
+        23,
         27,
         31,
         42,
@@ -3317,10 +3317,10 @@
       "commits": 2,
       "semesterCommits": 12,
       "activeDays": 1,
-      "lastCommit": "오늘",
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
-        4,
+        3,
         1,
         0,
         0,
@@ -3331,25 +3331,25 @@
       "recent": [
         {
           "message": "오류 파일",
-          "time": "오늘",
+          "time": "어제",
           "sha": "f75a0e6",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/f75a0e677339c687edd4dad13dffbc506371f88b"
         },
         {
           "message": "엑스트라 바퀴벌레 추가",
-          "time": "오늘",
+          "time": "어제",
           "sha": "1b1c757",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/1b1c75795b8fca82d063ceae953ba6ecac129c37"
         },
         {
           "message": "설정 패널 및 배경음 효과음 슬라이더 스크롤 버튼 추가",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "1986ef1",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/1986ef11df456c11e0d99197f230201840c64dd6"
         },
         {
           "message": "타이틀 화면 게임 시작, 설정, 나가기 버튼 및 게임 종료 패널, 네, 아니요 버튼 추가 ( 수정본 )",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "9404b85",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/9404b85eefc6a14448e544e95eb4804b6af34f7c"
         },
@@ -3370,7 +3370,7 @@
       "commits": 1,
       "semesterCommits": 4,
       "activeDays": 1,
-      "lastCommit": "오늘",
+      "lastCommit": "어제",
       "status": "active",
       "weekly": [
         1,
@@ -3384,7 +3384,7 @@
       "recent": [
         {
           "message": "콧수염 바퀴벌레 이미지 추가",
-          "time": "오늘",
+          "time": "어제",
           "sha": "be7332d",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/be7332d6ea9f5e69a41ab4ae7282eb05731f701c"
         },
@@ -3636,8 +3636,8 @@
       "lastCommit": "12일 전",
       "status": "inactive",
       "weekly": [
-        1,
-        12,
+        6,
+        7,
         0,
         0,
         0,
@@ -3689,8 +3689,8 @@
       "lastCommit": "12일 전",
       "status": "inactive",
       "weekly": [
-        3,
-        8,
+        4,
+        7,
         3,
         6,
         3,
@@ -3859,7 +3859,7 @@
         },
         {
           "message": "[Feat] 물 아이콘 및 체력바 추가",
-          "time": "42일 전",
+          "time": "43일 전",
           "sha": "0ca0096",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/0ca0096b017b658934d8b5261f449de6618c6e43"
         }
@@ -4103,7 +4103,7 @@
       "commits": 0,
       "semesterCommits": 17,
       "activeDays": 0,
-      "lastCommit": "16일 전",
+      "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
         2,
@@ -4117,13 +4117,13 @@
       "recent": [
         {
           "message": "[feat] 퍼즐 벽화 벽 3D 리소스 추가",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "40daaea",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/40daaeaccc4f6d7ae113154e121adf85527a97f0"
         },
         {
           "message": "[feat] 세팅 UI 아이콘 추가",
-          "time": "16일 전",
+          "time": "17일 전",
           "sha": "39ad328",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/39ad328d2ed1848e5f2555c1fbdc8854b173f889"
         },
@@ -4376,19 +4376,19 @@
         },
         {
           "message": "다만들었는데 플레이어가 보스에게 대미지를 못준다 아마 플레이어 문제 같은데 해결해라 ㅅㄱ",
-          "time": "오늘",
+          "time": "어제",
           "sha": "3a556e9",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/3a556e98fa84f8231634b1a0ddd585959ab81acf"
         },
         {
           "message": "2페이즈 거의 완성",
-          "time": "오늘",
+          "time": "어제",
           "sha": "dbc614e",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/dbc614e2415a03311fff303592fa2816e7c34dca"
         },
         {
           "message": "거대 레이저 180되면 레이저 나감",
-          "time": "오늘",
+          "time": "어제",
           "sha": "df18865",
           "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/df18865a1bd4646a642126d8e2bf283d68286385"
         }
@@ -4801,6 +4801,112 @@
       ]
     },
     {
+      "name": "Woong1016 (실제 커밋 작성자)",
+      "id": "Woong1016",
+      "team": "3학년 4팀",
+      "github": "Woong1016",
+      "repo": "yuseongmok/Delivery-service",
+      "commits": 10,
+      "semesterCommits": 66,
+      "activeDays": 4,
+      "lastCommit": "오늘",
+      "status": "active",
+      "weekly": [
+        7,
+        3,
+        1,
+        8,
+        1,
+        4,
+        10
+      ],
+      "recent": [
+        {
+          "message": "[Feat] 4챕터 맵 나브메시 추가",
+          "time": "오늘",
+          "sha": "c9bbd44",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/c9bbd44455359327331ff268a6f10dbfd05a7e26"
+        },
+        {
+          "message": "[Fix] 경비병 3인 버그 수정 및 기능 보완",
+          "time": "어제",
+          "sha": "bb1ba9b",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/bb1ba9b48cea56247e3659d3b6237a764af9248a"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 4",
+          "time": "어제",
+          "sha": "39120d5",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/39120d54880fb6a972f6dca5872780908686187d"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 3",
+          "time": "어제",
+          "sha": "abfc5f0",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/abfc5f0146137c3d653f93f9266e2692b3df42d5"
+        },
+        {
+          "message": "[Feat] 4챕터 프로토타입 스크립트 2",
+          "time": "어제",
+          "sha": "fabf715",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/fabf7159be2586d4d5d6e1e66d1642d25e2b8f7e"
+        }
+      ]
+    },
+    {
+      "name": "shingumingi (실제 커밋 작성자)",
+      "id": "shingumingi",
+      "team": "3학년 4팀",
+      "github": "shingumingi",
+      "repo": "yuseongmok/Delivery-service",
+      "commits": 6,
+      "semesterCommits": 41,
+      "activeDays": 5,
+      "lastCommit": "오늘",
+      "status": "active",
+      "weekly": [
+        2,
+        1,
+        4,
+        1,
+        1,
+        4,
+        6
+      ],
+      "recent": [
+        {
+          "message": "[Feat] 챕터3 납치 탈출 후 철창 추가",
+          "time": "오늘",
+          "sha": "dfa335b",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfa335b92aa0dabef72618b4cbca54cf652f62ab"
+        },
+        {
+          "message": "[Fix] 버그들 수정",
+          "time": "2일 전",
+          "sha": "dfe8c7e",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfe8c7ebf6484019d76c39e7c6f76e4b80431f05"
+        },
+        {
+          "message": "[Fix] 저장안했던거",
+          "time": "4일 전",
+          "sha": "3769a85",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/3769a85fbacfe49c75310c3f5844a66272834532"
+        },
+        {
+          "message": "[Fix] 경찰 제거 & UI 버그 수정 & 피자 한번에 3판 들수있게",
+          "time": "4일 전",
+          "sha": "f012d5d",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/f012d5dd99ca1387c75d747fc728148449b6f983"
+        },
+        {
+          "message": "[Feat] 납치 후 가게로 도망 구현",
+          "time": "5일 전",
+          "sha": "3f684a5",
+          "url": "https://github.com/yuseongmok/Delivery-service/commit/3f684a5354b927f4cffeb80dbead4855a1360363"
+        }
+      ]
+    },
+    {
       "name": "losieee (실제 커밋 작성자)",
       "id": "losieee",
       "team": "3학년 4팀",
@@ -4850,112 +4956,6 @@
           "time": "어제",
           "sha": "49538e3",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/49538e3e54a54f754c2be915eb2eb67c9ff0886e"
-        }
-      ]
-    },
-    {
-      "name": "Woong1016 (실제 커밋 작성자)",
-      "id": "Woong1016",
-      "team": "3학년 4팀",
-      "github": "Woong1016",
-      "repo": "yuseongmok/Delivery-service",
-      "commits": 9,
-      "semesterCommits": 65,
-      "activeDays": 3,
-      "lastCommit": "오늘",
-      "status": "active",
-      "weekly": [
-        7,
-        3,
-        1,
-        8,
-        1,
-        4,
-        9
-      ],
-      "recent": [
-        {
-          "message": "[Fix] 경비병 3인 버그 수정 및 기능 보완",
-          "time": "오늘",
-          "sha": "bb1ba9b",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/bb1ba9b48cea56247e3659d3b6237a764af9248a"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 4",
-          "time": "어제",
-          "sha": "39120d5",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/39120d54880fb6a972f6dca5872780908686187d"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 3",
-          "time": "어제",
-          "sha": "abfc5f0",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/abfc5f0146137c3d653f93f9266e2692b3df42d5"
-        },
-        {
-          "message": "[Feat] 4챕터 프로토타입 스크립트 2",
-          "time": "어제",
-          "sha": "fabf715",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/fabf7159be2586d4d5d6e1e66d1642d25e2b8f7e"
-        },
-        {
-          "message": "[Feat] 4챕터 스크립트 1",
-          "time": "어제",
-          "sha": "6f23ba4",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/6f23ba4c7102fd5dbc9e1c9a2ab152ad2ce6a12c"
-        }
-      ]
-    },
-    {
-      "name": "shingumingi (실제 커밋 작성자)",
-      "id": "shingumingi",
-      "team": "3학년 4팀",
-      "github": "shingumingi",
-      "repo": "yuseongmok/Delivery-service",
-      "commits": 5,
-      "semesterCommits": 40,
-      "activeDays": 4,
-      "lastCommit": "2일 전",
-      "status": "active",
-      "weekly": [
-        2,
-        1,
-        4,
-        1,
-        1,
-        4,
-        5
-      ],
-      "recent": [
-        {
-          "message": "[Fix] 버그들 수정",
-          "time": "2일 전",
-          "sha": "dfe8c7e",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/dfe8c7ebf6484019d76c39e7c6f76e4b80431f05"
-        },
-        {
-          "message": "[Fix] 저장안했던거",
-          "time": "4일 전",
-          "sha": "3769a85",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/3769a85fbacfe49c75310c3f5844a66272834532"
-        },
-        {
-          "message": "[Fix] 경찰 제거 & UI 버그 수정 & 피자 한번에 3판 들수있게",
-          "time": "4일 전",
-          "sha": "f012d5d",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/f012d5dd99ca1387c75d747fc728148449b6f983"
-        },
-        {
-          "message": "[Feat] 납치 후 가게로 도망 구현",
-          "time": "4일 전",
-          "sha": "3f684a5",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/3f684a5354b927f4cffeb80dbead4855a1360363"
-        },
-        {
-          "message": "[Fix] 레이싱 바리게이트 비활성화 안함",
-          "time": "6일 전",
-          "sha": "8bfeafa",
-          "url": "https://github.com/yuseongmok/Delivery-service/commit/8bfeafa6d2ebe61442e0e8a31f136534bddf7c60"
         }
       ]
     }

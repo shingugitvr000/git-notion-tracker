@@ -1,11 +1,57 @@
 {
-  "updatedAt": "2026. 12. 06. 03:38",
+  "updatedAt": "2026. 12. 06. 09:46",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "message": "[Feat] 4챕터 맵 나브메시 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/c9bbd44455359327331ff268a6f10dbfd05a7e26",
+      "date": "2026-12-05T23:07:17Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "Woong1016",
+      "gitAuthorName": "Woong1016",
+      "gitAuthorEmail": "yol7122@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 2400,
+        "deletions": 410,
+        "meaningful_change": 2794,
+        "meaningful_file_count": 5,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "message": "[Feat] 챕터3 납치 탈출 후 철창 추가",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/dfa335b92aa0dabef72618b4cbca54cf652f62ab",
+      "date": "2026-12-05T19:05:28Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "shingumingi",
+      "gitAuthorName": "shingumingi",
+      "gitAuthorEmail": "pettid0314@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 7,
+        "additions": 227341,
+        "deletions": 305,
+        "meaningful_change": 227646,
+        "meaningful_file_count": 7,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
     {
       "projectName": "1학년 A반 1팀",
       "repo": "chimchimjam377/TeamProject---Singularity-Thief",
