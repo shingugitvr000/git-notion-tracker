@@ -1,11 +1,149 @@
 {
-  "updatedAt": "2026. 12. 10. 03:15",
+  "updatedAt": "2026. 12. 10. 16:49",
   "verificationLabels": {
     "verified": "등록된 GitHub ID와 일치",
     "mismatch": "다른 GitHub 계정의 커밋",
     "unlinked": "GitHub 계정 연결을 확인할 수 없음"
   },
   "commits": [
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "7852b2842e214fcf67e818d89a91f3e075d1b60f",
+      "message": "[Feat] 3챕터 미션 및 피날레 보강",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/7852b2842e214fcf67e818d89a91f3e075d1b60f",
+      "date": "2026-12-10T07:13:13Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "yuseongmok",
+      "gitAuthorName": "yuseongmok",
+      "gitAuthorEmail": "yousm112783@daum.net",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 52,
+        "additions": 527792,
+        "deletions": 5985,
+        "meaningful_change": 533735,
+        "meaningful_file_count": 36,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 1팀",
+      "repo": "suyan05/PharaohCube",
+      "branch": "main",
+      "sha": "5968f09988ce870c20f5cc2c6844a238cfb35d73",
+      "message": "[Chore] 치트 다시 켜기, 설정 창 치트키 버튼 복구",
+      "url": "https://github.com/suyan05/PharaohCube/commit/5968f09988ce870c20f5cc2c6844a238cfb35d73",
+      "date": "2026-12-10T03:10:22Z",
+      "expectedGithub": "suyan05",
+      "actualGithub": "kangxogh1013",
+      "gitAuthorName": "kangxogh1013",
+      "gitAuthorEmail": "ho1013sl@naver.com",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 22,
+        "additions": 374,
+        "deletions": 28,
+        "meaningful_change": 366,
+        "meaningful_file_count": 17,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "1학년 A반 1팀",
+      "repo": "chimchimjam377/TeamProject---Singularity-Thief",
+      "branch": "main",
+      "sha": "d1b54b154b396556ccb97f65ccf39ae3de74484d",
+      "message": "이젠 지긋지긋해!!",
+      "url": "https://github.com/chimchimjam377/TeamProject---Singularity-Thief/commit/d1b54b154b396556ccb97f65ccf39ae3de74484d",
+      "date": "2026-12-10T02:40:09Z",
+      "expectedGithub": "chimchimjam377",
+      "actualGithub": "chimchimjam377",
+      "gitAuthorName": "chimchimjam377",
+      "gitAuthorEmail": "chimchimjam377@gmail.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 6,
+        "additions": 1242,
+        "deletions": 403,
+        "meaningful_change": 1645,
+        "meaningful_file_count": 6,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "2학년 7팀",
+      "repo": "23jihwan/7_tim",
+      "branch": "main",
+      "sha": "97a1cf9221b100360f6cfc8b99163c17572a140c",
+      "message": "[Feat]몬스터 체력바 구현 / 상태이상 효과 이미지화",
+      "url": "https://github.com/23jihwan/7_tim/commit/97a1cf9221b100360f6cfc8b99163c17572a140c",
+      "date": "2026-12-10T00:36:24Z",
+      "expectedGithub": "23jihwan",
+      "actualGithub": "junhae01",
+      "gitAuthorName": "junhae0",
+      "gitAuthorEmail": "jh040101@g.shingu.ac.kr",
+      "verification": "mismatch",
+      "analysis": {
+        "changed_files": 33,
+        "additions": 3156,
+        "deletions": 15,
+        "meaningful_change": 1570,
+        "meaningful_file_count": 18,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 4팀",
+      "repo": "yuseongmok/Delivery-service",
+      "branch": "main",
+      "sha": "11bb34674f62f16172e6fd63d60e74f28a7e33c6",
+      "message": "[Feat] 3챕터 미션 보강 작업중",
+      "url": "https://github.com/yuseongmok/Delivery-service/commit/11bb34674f62f16172e6fd63d60e74f28a7e33c6",
+      "date": "2026-12-09T20:20:18Z",
+      "expectedGithub": "yuseongmok",
+      "actualGithub": "yuseongmok",
+      "gitAuthorName": "yuseongmok",
+      "gitAuthorEmail": "yousm112783@daum.net",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 62,
+        "additions": 19229,
+        "deletions": 1917,
+        "meaningful_change": 20750,
+        "meaningful_file_count": 50,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
+    {
+      "projectName": "3학년 2팀",
+      "repo": "Taehyeon88/Graduation-project",
+      "branch": "main",
+      "sha": "86896c2507cbec4079f53340424eba8e5a0fa343",
+      "message": "[Feat] 스테이지 2~6 콘텐츠 및 신교의 토템 정보 UI·발동 표시 추가",
+      "url": "https://github.com/Taehyeon88/Graduation-project/commit/86896c2507cbec4079f53340424eba8e5a0fa343",
+      "date": "2026-12-09T19:23:50Z",
+      "expectedGithub": "Taehyeon88",
+      "actualGithub": "Taehyeon88",
+      "gitAuthorName": "Taehyeon88",
+      "gitAuthorEmail": "Taehyeon5376@naver.com",
+      "verification": "verified",
+      "analysis": {
+        "changed_files": 58,
+        "additions": 4973,
+        "deletions": 423,
+        "meaningful_change": 4985,
+        "meaningful_file_count": 43,
+        "suspicious_score": 0,
+        "judgment": "정상"
+      }
+    },
     {
       "projectName": "3학년 2팀",
       "repo": "Taehyeon88/Graduation-project",
