@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 18. 07:40",
+  "updatedAt": "2026. 12. 18. 10:56",
   "students": [
     {
       "name": "2학년 1팀",
@@ -68,8 +68,8 @@
       "lastCommit": "7일 전",
       "status": "watch",
       "weekly": [
-        1,
-        5,
+        2,
+        4,
         21,
         7,
         16,
@@ -274,9 +274,9 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 9,
+      "commits": 8,
       "semesterCommits": 109,
-      "activeDays": 3,
+      "activeDays": 2,
       "lastCommit": "어제",
       "status": "active",
       "weekly": [
@@ -284,9 +284,9 @@
         0,
         6,
         0,
-        5,
+        6,
         52,
-        9
+        8
       ],
       "recent": [
         {
@@ -439,8 +439,8 @@
       "lastCommit": "8일 전",
       "status": "inactive",
       "weekly": [
-        0,
-        4,
+        1,
+        3,
         2,
         1,
         2,
@@ -1051,7 +1051,7 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
@@ -1098,7 +1098,7 @@
         },
         {
           "message": "[Feat]몬스터 체력바 구현 / 상태이상 효과 이미지화",
-          "time": "7일 전",
+          "time": "8일 전",
           "sha": "97a1cf9",
           "url": "https://github.com/23jihwan/7_tim/commit/97a1cf9221b100360f6cfc8b99163c17572a140c"
         },
@@ -1636,8 +1636,8 @@
       "weekly": [
         2,
         19,
-        30,
-        11,
+        31,
+        10,
         0,
         5,
         0
@@ -1663,13 +1663,13 @@
         },
         {
           "message": "[Feat] F10 개발자 대시보드 추가",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "9a7db74",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/9a7db747668143c571f4542f077e932da294bde2"
         },
         {
           "message": "[Feat] 탬핑을 수평 맞추기 → 압력 맞추기 두 단계로 단순화",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "0b1df2e",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/0b1df2ee6d6c828d6acbf4fc83bb31ea168512fb"
         }
@@ -1942,8 +1942,8 @@
       "weekly": [
         0,
         0,
-        32,
-        6,
+        35,
+        3,
         1,
         0,
         0
@@ -1975,7 +1975,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -2293,7 +2293,7 @@
         },
         {
           "message": "[feat] 물타일 추가",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "27d48fb",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/27d48fbfc37b8bc3440546d9031f8399f60b6fb0"
         }
@@ -2430,8 +2430,8 @@
       "weekly": [
         0,
         8,
-        20,
-        14,
+        21,
+        13,
         18,
         10,
         0
@@ -2945,13 +2945,13 @@
         },
         {
           "message": "[feat] 스탬프 데이터 생성",
-          "time": "61일 전",
+          "time": "62일 전",
           "sha": "fdfa5c6",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/fdfa5c6634ff90f1ef28bbba14b67b80c97f9047"
         },
         {
           "message": "[Refactor] 스탬프 데이터 처리 변경",
-          "time": "61일 전",
+          "time": "62일 전",
           "sha": "4dc3053",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4dc305309ed687f9966c7fc26f00e22e8e456dc1"
         },
@@ -3267,9 +3267,9 @@
       "lastCommit": "7일 전",
       "status": "watch",
       "weekly": [
-        30,
-        13,
-        60,
+        32,
+        12,
+        59,
         24,
         26,
         31,
@@ -3449,13 +3449,13 @@
         },
         {
           "message": "다이얼로그 패널 이미지 추가",
-          "time": "59일 전",
+          "time": "60일 전",
           "sha": "e4ef150",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/e4ef1502ec5d78899bd2d5751542f927817bd6aa"
         },
         {
           "message": "장수풍뎅이 NPC 이미지 추가",
-          "time": "66일 전",
+          "time": "67일 전",
           "sha": "adf0dc6",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/adf0dc690dcfa226f65ff66b9ac4f72ce9c13ada"
         }
@@ -3565,7 +3565,7 @@
         },
         {
           "message": "[Feat] 대화창 UI 및 아이템 아이콘 추가",
-          "time": "53일 전",
+          "time": "54일 전",
           "sha": "c9c79df",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/c9c79df52e2c28b053bf099cafb95cdaa07353bc"
         }
@@ -3724,7 +3724,7 @@
         },
         {
           "message": "[fix] 치트엔진 Input 인식되지 않는 버그 수정",
-          "time": "52일 전",
+          "time": "53일 전",
           "sha": "6cf7082",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/6cf7082ec11eac53a0dc8658ce844c9c639eeaf6"
         }
@@ -4594,9 +4594,9 @@
       "team": "Taehyeon88",
       "github": "Taehyeon88",
       "repo": "Taehyeon88/Graduation-project",
-      "commits": 9,
+      "commits": 8,
       "semesterCommits": 109,
-      "activeDays": 3,
+      "activeDays": 2,
       "lastCommit": "어제",
       "status": "active",
       "weekly": [
@@ -4604,9 +4604,9 @@
         0,
         6,
         0,
-        5,
+        6,
         52,
-        9
+        8
       ],
       "recent": [
         {
