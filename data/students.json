@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 20. 06:35",
+  "updatedAt": "2026. 12. 20. 09:29",
   "students": [
     {
       "name": "2학년 1팀",
@@ -50,7 +50,7 @@
         },
         {
           "message": "[Fix]맵 배치 수정",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "8a6722c",
           "url": "https://github.com/suyan05/PharaohCube/commit/8a6722c485e74bffff25d3bc1eab00fc639458d3"
         }
@@ -456,7 +456,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "10일 전",
+          "time": "11일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -920,8 +920,8 @@
         8,
         1,
         4,
-        9,
-        14,
+        10,
+        13,
         0
       ],
       "recent": [
@@ -939,7 +939,7 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
@@ -1051,13 +1051,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -1125,7 +1125,7 @@
       "commits": 0,
       "semesterCommits": 27,
       "activeDays": 0,
-      "lastCommit": "19일 전",
+      "lastCommit": "20일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -1139,7 +1139,7 @@
       "recent": [
         {
           "message": "[Feat] 2층 구현 완료",
-          "time": "19일 전",
+          "time": "20일 전",
           "sha": "3cf405b",
           "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9"
         },
@@ -1266,8 +1266,8 @@
         0,
         10,
         6,
-        11,
-        2,
+        12,
+        1,
         0,
         0
       ],
@@ -1280,7 +1280,7 @@
         },
         {
           "message": "[FEAT] 게임(스크립트)최적화 1차",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "71a71a2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208"
         },
@@ -1975,7 +1975,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -2022,13 +2022,13 @@
         },
         {
           "message": "[13]11.20일자 할당량 최종 수정",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "a346393",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/a3463932c522aa461e7b6d5a598a09ada1030b05"
         },
         {
           "message": "[12]나머지 ui",
-          "time": "29일 전",
+          "time": "30일 전",
           "sha": "36ae10b",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/36ae10b93be1c302caa7b4fed03b3e983ad5d1f9"
         }
@@ -4869,8 +4869,8 @@
         8,
         1,
         4,
-        9,
-        14,
+        10,
+        13,
         0
       ],
       "recent": [
@@ -4888,7 +4888,7 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "12일 전",
+          "time": "13일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
