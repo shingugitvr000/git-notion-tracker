@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 21. 05:28",
+  "updatedAt": "2026. 12. 21. 08:46",
   "students": [
     {
       "name": "2학년 1팀",
@@ -50,7 +50,7 @@
         },
         {
           "message": "[Fix]맵 배치 수정",
-          "time": "55일 전",
+          "time": "56일 전",
           "sha": "8a6722c",
           "url": "https://github.com/suyan05/PharaohCube/commit/8a6722c485e74bffff25d3bc1eab00fc639458d3"
         }
@@ -69,8 +69,8 @@
       "status": "inactive",
       "weekly": [
         5,
-        18,
-        11,
+        22,
+        7,
         8,
         16,
         7,
@@ -284,8 +284,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        14,
+        44,
         8
       ],
       "recent": [
@@ -456,7 +456,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "11일 전",
+          "time": "12일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -754,7 +754,7 @@
       "commits": 0,
       "semesterCommits": 58,
       "activeDays": 0,
-      "lastCommit": "106일 전",
+      "lastCommit": "107일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -768,7 +768,7 @@
       "recent": [
         {
           "message": "[Feat] 타이머 및 게임 종료 결과 UI 추가",
-          "time": "106일 전",
+          "time": "107일 전",
           "sha": "76b6ffc",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/76b6ffc6ae207ddeb3d48a586ee9ca4a598a1880"
         },
@@ -810,8 +810,8 @@
       "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
-        8,
-        7,
+        9,
+        6,
         6,
         0,
         2,
@@ -917,11 +917,11 @@
       "status": "inactive",
       "weekly": [
         8,
-        1,
-        4,
         2,
-        18,
-        4,
+        3,
+        2,
+        20,
+        2,
         0
       ],
       "recent": [
@@ -939,13 +939,13 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
         {
           "message": "[Feat] 헬리콥터 씬 기능 추가 : 플레어(미사일 회피용 F키)",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "c97bfab",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/c97bfabd102fd8a5e0d89a2a4b2a74ad016e1238"
         },
@@ -1025,8 +1025,8 @@
         1,
         2,
         1,
-        0,
         3,
+        0,
         3,
         0
       ],
@@ -1051,13 +1051,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -1125,21 +1125,21 @@
       "commits": 0,
       "semesterCommits": 27,
       "activeDays": 0,
-      "lastCommit": "20일 전",
+      "lastCommit": "21일 전",
       "status": "inactive",
       "weekly": [
         0,
         1,
         3,
-        1,
-        1,
+        2,
+        0,
         0,
         0
       ],
       "recent": [
         {
           "message": "[Feat] 2층 구현 완료",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "3cf405b",
           "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9"
         },
@@ -1157,7 +1157,7 @@
         },
         {
           "message": "[Feat] 엘리트몬스터 2단계 조합법 레시피 보스 3단계 조합법 레시피 보상 구현 및 이벤트에서 2,3단계 조합 레시피 뜨게 구현",
-          "time": "28일 전",
+          "time": "29일 전",
           "sha": "b4868de",
           "url": "https://github.com/23jihwan/7_tim/commit/b4868de24b2db3b6f784964c03b7aa8c4ca77c25"
         },
@@ -1280,25 +1280,25 @@
         },
         {
           "message": "[FEAT] 게임(스크립트)최적화 1차",
-          "time": "21일 전",
+          "time": "22일 전",
           "sha": "71a71a2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208"
         },
         {
           "message": "[FEAT] 팝업 데이터 초기화 2",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "539f31d",
           "url": "https://github.com/esuvean/PRESS-START_/commit/539f31db48f7f56829f484198c6cd980bac47e3d"
         },
         {
           "message": "[FEAT] 팝업 카테고리 배치",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "cd7d28a",
           "url": "https://github.com/esuvean/PRESS-START_/commit/cd7d28afb1a0d55b78f4af05d26d4723a12476c5"
         },
         {
           "message": "[FEAT] 팝업 배치 초기화 데이터 초기화",
-          "time": "22일 전",
+          "time": "23일 전",
           "sha": "38c61fc",
           "url": "https://github.com/esuvean/PRESS-START_/commit/38c61fca4dffee8e6a438e8b520f7aae8a2dc78b"
         }
@@ -2022,13 +2022,13 @@
         },
         {
           "message": "[13]11.20일자 할당량 최종 수정",
-          "time": "30일 전",
+          "time": "31일 전",
           "sha": "a346393",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/a3463932c522aa461e7b6d5a598a09ada1030b05"
         },
         {
           "message": "[12]나머지 ui",
-          "time": "30일 전",
+          "time": "31일 전",
           "sha": "36ae10b",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/36ae10b93be1c302caa7b4fed03b3e983ad5d1f9"
         }
@@ -2666,7 +2666,7 @@
       "commits": 0,
       "semesterCommits": 11,
       "activeDays": 0,
-      "lastCommit": "54일 전",
+      "lastCommit": "55일 전",
       "status": "inactive",
       "weekly": [
         0,
@@ -2680,31 +2680,31 @@
       "recent": [
         {
           "message": "Merge branch 'main' of https://github.com/qkrgml59/2026_2_TeamProject",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "6333835",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/63338356b00ee5260c0ff936fa116618be7a34b4"
         },
         {
           "message": "Merge team MapTest tilemap history into local prototype",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "a2e2900",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/a2e2900c53966ab4a272fe257c67b6cde7916c9f"
         },
         {
           "message": "[Fix] 새 게임 시작 씬을 MapTest로 변경",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "c5718a2",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/c5718a2fbda53d59de9fa6a558aeb3eec3cbd31f"
         },
         {
           "message": "[Fix] MapTest에서 슬라이딩 비활성화",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "04e1673",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/04e1673226b1724253f244785b76f4896df905aa"
         },
         {
           "message": "[Feat] 지도 및 구역 이동, char2로 신규 캐릭터 전환 추가",
-          "time": "54일 전",
+          "time": "55일 전",
           "sha": "e0517d4",
           "url": "https://github.com/qkrgml59/2026_2_TeamProject/commit/e0517d4b41308bc74d5b2048ddbe8e7346f8797e"
         }
@@ -3355,7 +3355,7 @@
         },
         {
           "message": "설정 패널 및 배경음 효과음 슬라이더 스크롤 버튼 추가",
-          "time": "32일 전",
+          "time": "33일 전",
           "sha": "1986ef1",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/1986ef11df456c11e0d99197f230201840c64dd6"
         }
@@ -4076,7 +4076,7 @@
         },
         {
           "message": "[feat] 퍼즐 벽화 벽 3D 리소스 추가",
-          "time": "31일 전",
+          "time": "32일 전",
           "sha": "40daaea",
           "url": "https://github.com/surren01522-tech/2026_02_GameProject_Eurydice/commit/40daaeaccc4f6d7ae113154e121adf85527a97f0"
         },
@@ -4110,8 +4110,8 @@
         8,
         4,
         1,
-        1,
-        9,
+        2,
+        8,
         0
       ],
       "recent": [
@@ -4604,8 +4604,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        14,
+        44,
         8
       ],
       "recent": [
@@ -4759,8 +4759,8 @@
       "lastCommit": "10일 전",
       "status": "inactive",
       "weekly": [
-        8,
-        7,
+        9,
+        6,
         6,
         0,
         2,
@@ -4866,11 +4866,11 @@
       "status": "inactive",
       "weekly": [
         8,
-        1,
-        4,
         2,
-        18,
-        4,
+        3,
+        2,
+        20,
+        2,
         0
       ],
       "recent": [
@@ -4888,13 +4888,13 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
         {
           "message": "[Feat] 헬리콥터 씬 기능 추가 : 플레어(미사일 회피용 F키)",
-          "time": "13일 전",
+          "time": "14일 전",
           "sha": "c97bfab",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/c97bfabd102fd8a5e0d89a2a4b2a74ad016e1238"
         },
