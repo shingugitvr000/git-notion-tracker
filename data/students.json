@@ -1,7 +1,7 @@
 {
   "course": "Git 프로젝트 활동 현황",
   "notionUrl": "https://abaft-vibraphone-8f7.notion.site/Git-3c28655a72df80199dafc115fef9ddd4?pvs=74",
-  "updatedAt": "2026. 12. 28. 06:15",
+  "updatedAt": "2026. 12. 28. 10:28",
   "students": [
     {
       "name": "2학년 1팀",
@@ -50,7 +50,7 @@
         },
         {
           "message": "[Fix]맵 배치 수정",
-          "time": "62일 전",
+          "time": "63일 전",
           "sha": "8a6722c",
           "url": "https://github.com/suyan05/PharaohCube/commit/8a6722c485e74bffff25d3bc1eab00fc639458d3"
         }
@@ -68,8 +68,8 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        19,
-        10,
+        22,
+        7,
         8,
         16,
         7,
@@ -283,8 +283,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        15,
+        43,
         8,
         0
       ],
@@ -456,7 +456,7 @@
         },
         {
           "message": "[Fix] 벽 수정, 미션 콜라이더 수정",
-          "time": "18일 전",
+          "time": "19일 전",
           "sha": "fb82c2f",
           "url": "https://github.com/ahyun04/26TeamProject_2/commit/fb82c2fae1c09caa941917e687beb4bc1b27b261"
         },
@@ -810,7 +810,7 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        7,
+        6,
         6,
         0,
         2,
@@ -916,11 +916,11 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        1,
-        4,
         2,
-        19,
         3,
+        2,
+        20,
+        2,
         0,
         0
       ],
@@ -939,7 +939,7 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
@@ -1024,8 +1024,8 @@
       "weekly": [
         2,
         1,
-        0,
         3,
+        0,
         3,
         0,
         0
@@ -1051,13 +1051,13 @@
         },
         {
           "message": "빌드파일 다시 올림",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "a2a04de",
           "url": "https://github.com/23jihwan/7_tim/commit/a2a04deb853a82eeedda9dc9327ee63f32477943"
         },
         {
           "message": "빌드 파일 및 LFS 설정 추가",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "b11beac",
           "url": "https://github.com/23jihwan/7_tim/commit/b11beac56ffa4be757f637ab6eda7ae43be76364"
         }
@@ -1098,7 +1098,7 @@
         },
         {
           "message": "[Feat]몬스터 체력바 구현 / 상태이상 효과 이미지화",
-          "time": "17일 전",
+          "time": "18일 전",
           "sha": "97a1cf9",
           "url": "https://github.com/23jihwan/7_tim/commit/97a1cf9221b100360f6cfc8b99163c17572a140c"
         },
@@ -1125,13 +1125,13 @@
       "commits": 0,
       "semesterCommits": 27,
       "activeDays": 0,
-      "lastCommit": "27일 전",
+      "lastCommit": "28일 전",
       "status": "inactive",
       "weekly": [
         1,
         3,
-        1,
-        1,
+        2,
+        0,
         0,
         0,
         0
@@ -1139,7 +1139,7 @@
       "recent": [
         {
           "message": "[Feat] 2층 구현 완료",
-          "time": "27일 전",
+          "time": "28일 전",
           "sha": "3cf405b",
           "url": "https://github.com/23jihwan/7_tim/commit/3cf405bd0043beafafbe3ed5eb5422a5a82de3d9"
         },
@@ -1280,7 +1280,7 @@
         },
         {
           "message": "[FEAT] 게임(스크립트)최적화 1차",
-          "time": "28일 전",
+          "time": "29일 전",
           "sha": "71a71a2",
           "url": "https://github.com/esuvean/PRESS-START_/commit/71a71a2570002125b6911465afc2d9e07a420208"
         },
@@ -1637,8 +1637,8 @@
         17,
         41,
         0,
-        0,
-        5,
+        2,
+        3,
         0,
         0
       ],
@@ -1663,13 +1663,13 @@
         },
         {
           "message": "[Feat] F10 개발자 대시보드 추가",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "9a7db74",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/9a7db747668143c571f4542f077e932da294bde2"
         },
         {
           "message": "[Feat] 탬핑을 수평 맞추기 → 압력 맞추기 두 단계로 단순화",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "0b1df2e",
           "url": "https://github.com/simo07d7PG/Team_JJAMBBAP/commit/0b1df2ee6d6c828d6acbf4fc83bb31ea168512fb"
         }
@@ -1975,7 +1975,7 @@
         },
         {
           "message": "[Fix] 업적 칸 나가기 버튼 오류 수정 ( 해당 업적 패널 속 , 업적 모은 칸의 viewport Raycast Targrt의 문제였음)",
-          "time": "37일 전",
+          "time": "38일 전",
           "sha": "978efc8",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/978efc88a702b97762981ddf3e7e75f520ae3e57"
         }
@@ -2022,13 +2022,13 @@
         },
         {
           "message": "[13]11.20일자 할당량 최종 수정",
-          "time": "37일 전",
+          "time": "38일 전",
           "sha": "a346393",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/a3463932c522aa461e7b6d5a598a09ada1030b05"
         },
         {
           "message": "[12]나머지 ui",
-          "time": "37일 전",
+          "time": "38일 전",
           "sha": "36ae10b",
           "url": "https://github.com/jeolje934-dot/GPA_6A_TeamProject/commit/36ae10b93be1c302caa7b4fed03b3e983ad5d1f9"
         }
@@ -2293,7 +2293,7 @@
         },
         {
           "message": "[feat] 물타일 추가",
-          "time": "64일 전",
+          "time": "65일 전",
           "sha": "27d48fb",
           "url": "https://github.com/yungyeong08/4team_project_02/commit/27d48fbfc37b8bc3440546d9031f8399f60b6fb0"
         }
@@ -2428,8 +2428,8 @@
       "lastCommit": "19일 전",
       "status": "inactive",
       "weekly": [
-        9,
-        31,
+        10,
+        30,
         9,
         9,
         10,
@@ -2945,13 +2945,13 @@
         },
         {
           "message": "[feat] 스탬프 데이터 생성",
-          "time": "71일 전",
+          "time": "72일 전",
           "sha": "fdfa5c6",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/fdfa5c6634ff90f1ef28bbba14b67b80c97f9047"
         },
         {
           "message": "[Refactor] 스탬프 데이터 처리 변경",
-          "time": "71일 전",
+          "time": "72일 전",
           "sha": "4dc3053",
           "url": "https://github.com/JungYS24/Tricky-Yacht/commit/4dc305309ed687f9966c7fc26f00e22e8e456dc1"
         },
@@ -3192,8 +3192,8 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        18,
-        49,
+        17,
+        48,
         4,
         5,
         5,
@@ -3267,8 +3267,8 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        41,
-        37,
+        42,
+        36,
         31,
         20,
         22,
@@ -3449,13 +3449,13 @@
         },
         {
           "message": "다이얼로그 패널 이미지 추가",
-          "time": "69일 전",
+          "time": "70일 전",
           "sha": "e4ef150",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/e4ef1502ec5d78899bd2d5751542f927817bd6aa"
         },
         {
           "message": "장수풍뎅이 NPC 이미지 추가",
-          "time": "76일 전",
+          "time": "77일 전",
           "sha": "adf0dc6",
           "url": "https://github.com/tjd6356-afk/2-_-/commit/adf0dc690dcfa226f65ff66b9ac4f72ce9c13ada"
         }
@@ -3565,7 +3565,7 @@
         },
         {
           "message": "[Feat] 대화창 UI 및 아이템 아이콘 추가",
-          "time": "63일 전",
+          "time": "64일 전",
           "sha": "c9c79df",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/c9c79df52e2c28b053bf099cafb95cdaa07353bc"
         }
@@ -3724,7 +3724,7 @@
         },
         {
           "message": "[fix] 치트엔진 Input 인식되지 않는 버그 수정",
-          "time": "62일 전",
+          "time": "63일 전",
           "sha": "6cf7082",
           "url": "https://github.com/Tiphe0821/GameProject_T3_1_B/commit/6cf7082ec11eac53a0dc8658ce844c9c639eeaf6"
         }
@@ -4303,8 +4303,8 @@
         6,
         17,
         24,
-        21,
-        21,
+        23,
+        19,
         0,
         0
       ],
@@ -4603,8 +4603,8 @@
         0,
         6,
         0,
-        13,
-        45,
+        15,
+        43,
         8,
         0
       ],
@@ -4759,7 +4759,7 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        7,
+        6,
         6,
         0,
         2,
@@ -4865,11 +4865,11 @@
       "lastCommit": "17일 전",
       "status": "inactive",
       "weekly": [
-        1,
-        4,
         2,
-        19,
         3,
+        2,
+        20,
+        2,
         0,
         0
       ],
@@ -4888,7 +4888,7 @@
         },
         {
           "message": "[Fix]헬리콥터 총기 발사 오류 해결완료",
-          "time": "20일 전",
+          "time": "21일 전",
           "sha": "187e81b",
           "url": "https://github.com/yuseongmok/Delivery-service/commit/187e81b1dd470f3513f43f61425571eb37238000"
         },
